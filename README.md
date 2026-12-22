@@ -10,5 +10,7 @@ Basic Usage: To install the driver, run install.bat. To uninstall, run uninstall
 
 使用方式：用install.bat安装驱动，用uninstall.bat卸载驱动。如果要运行之前提到的两个被验证可以部分运行的程序运行3DMark.bat/HumanFallFlat.bat（前提是电脑上安装了steam并且安装了这两个应用）。通过Steam打开游戏大概率会失败。
 
+<img width="1541" height="921" alt="3dmark" src="https://github.com/user-attachments/assets/9bfb012a-c198-441f-a469-57b7735ba2a5" />
 
+<img width="1495" height="923" alt="humanfallflat" src="https://github.com/user-attachments/assets/82aa402f-95cf-4bdb-b066-cda651b055d1" />
 
