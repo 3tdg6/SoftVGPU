@@ -1,0 +1,63 @@
+(21:47:41:632)	FurMark 2.11.0.4 (build: Oct 26 2026@16:22:04)
+(21:47:41:633)	(c)2007-2026 Geeks3D
+(21:47:41:633)	homepage: https://www.geeks3d.com/furmark/
+(21:47:41:633)	discord server : https://geeks3d.com/discord/
+(21:47:41:633)	FurMark (GeeXLab engine) initialization...
+(21:47:41:633)	command line: C:\Users\a\Documents\deepseek-harness\default-workspace\cpu-gfx\furmark\app\FurMark_win64\furmark.exe --demo furmark-gl --width 960 --height 540 --max-time 24 --vsync 0 --print-render-speed --disable-demo-options 
+(21:47:41:633)	FurMark home directory: C:\Users\a\Documents\deepseek-harness\default-workspace\cpu-gfx\furmark\app\FurMark_win64\
+(21:47:41:633)	[stb] STB image loader. Supported formats: *.JPEG, *.PNG, *.TGA, *.BMP, *.PSD, *.GIF, *.HDR, *.PIC
+(21:47:41:633)	[tinyexr] EXR image loader.
+(21:47:41:633)	[lib3ds] Lib3ds loader (core plugin).
+(21:47:41:633)	[ObjLoaderV1] OBJ 3D loader (core plugin).
+(21:47:41:633)	[ObjLoaderV2] OBJ loader based on Tiny OBJ Loader (core plugin).
+(21:47:41:633)	[STL] STL (StereoLithography) 3D loader (core plugin).
+(21:47:41:633)	[glTF] glTF 3D loader (core plugin).
+(21:47:41:633)	[SQLite3] SQLite3 version 3.54.1
+(21:47:41:633)	GraphX Core 0.62.1.0 (codename: Dirac) initialization ok.
+(21:47:41:633)	Windows version: Windows 11 build 26100
+(21:47:41:633)	HW platform type: PC
+(21:47:41:634)	SW platform type: Windows 64-bit
+(21:47:41:636)	[GpuMonitor] Operating system detected: Windows 11 build 26100
+(21:47:41:646)	[GpuMonitor] Num GPUs detected: 2
+(21:47:41:647)	[GpuMonitor] > GPU0
+(21:47:41:647)	[GpuMonitor]   - name: VMware SVGA 3D
+(21:47:41:647)	[GpuMonitor]   - PCI codes: 0x15AD-0x0405
+(21:47:41:647)	[GpuMonitor]   - VBIOS: n/a
+(21:47:41:647)	[GpuMonitor]   - driver: 9.17.9.4 (12-18-2024) GL:C:\WINDOWS\System32\mesadrv.dll
+(21:47:41:647)	[GpuMonitor] > GPU1
+(21:47:41:647)	[GpuMonitor]   - name: CpuGraphics Virtual Display Adapter
+(21:47:41:647)	[GpuMonitor]   - PCI codes: 0x11BB9-0x13CEE
+(21:47:41:647)	[GpuMonitor]   - driver: 1.0.0.0 (12-21-2026)
+(21:47:41:647)	FurMark (GeeXLab engine) started ok.
+(21:47:41:647)	system DPI: 96
+(21:47:41:667)	3D window size: 976 x 579
+(21:47:41:732)	current DPI: xdpi(96), ydpi(96) - DPI scale: 1.0
+(21:47:41:932)	GL_RENDERER: llvmpipe (LLVM 23.1.7, 256 bits)
+(21:47:41:933)	GL_VENDOR: Mesa
+(21:47:41:933)	GL_VERSION: 4.6 (Compatibility Profile) Mesa 26.3.2 (git-fe31263565)
+(21:47:41:933)	GL_SHADING_LANGUAGE_VERSION: 4.60
+(21:47:41:933)	OpenGL version detected: 4.6
+(21:47:41:933)	OpenGL extensions: 325
+(21:47:42:084)	[ArtifactScanner] Artifact scanner for GPU stability checking.
+(21:47:46:979)	frame 1 ; FPS: 0 ; dt: 0.005 ms ; time: 0.0 sec
+(21:47:50:489)	frame 2 ; FPS: 2 ; dt: 4473.288 ms ; time: 4.5 sec
+(21:47:53:800)	frame 3 ; FPS: 1 ; dt: 3441.837 ms ; time: 7.9 sec
+(21:47:57:128)	frame 4 ; FPS: 1 ; dt: 3311.794 ms ; time: 11.2 sec
+(21:48:00:399)	frame 5 ; FPS: 1 ; dt: 3327.271 ms ; time: 14.6 sec
+(21:48:03:702)	frame 6 ; FPS: 1 ; dt: 3270.723 ms ; time: 17.8 sec
+(21:48:07:015)	frame 7 ; FPS: 1 ; dt: 3301.722 ms ; time: 21.1 sec
+(21:48:10:261)	[ Demo Quick Stats ]
+(21:48:10:262)	- demo                 : FurMark (GL) (built-in: YES)
+(21:48:10:262)	- renderer             : llvmpipe (LLVM 23.1.7, 256 bits)
+(21:48:10:263)	- 3D API               : OpenGL 4.6 (Compatibility Profile) Mesa 26.3.2 (git-fe31263565)
+(21:48:10:264)	- resolution           : 960x540
+(21:48:10:264)	- antialiasing         : Off
+(21:48:10:265)	- frames               : 8
+(21:48:10:265)	- duration             : 24440 ms (0d 00:00:24)
+(21:48:10:265)	- FPS (min/avg/max)    : 0 / 0 / 2
+(21:48:10:266)	- GPU 0: VMware SVGA 3D [15AD- 405]
+(21:48:10:266)	- GPU 1: CpuGraphics Virtual Display Adapter [11BB9-13CEE]
+(21:48:10:267)	frame 8 ; FPS: 1 ; dt: 3314.166 ms ; time: 24.4 sec
+(21:48:10:959)	FurMark (GeeXLab engine) is shutting down...
+(21:48:10:960)	GraphX Core stopped ok.
+(21:48:10:960)	FurMark (GeeXLab engine) shutdown ok.

@@ -1,0 +1,8 @@
+﻿DXGI_ADAPTER[0]: VMware SVGA 3D (software=false, vendor=0x15AD, device=0x0405)
+DXGI_ADAPTER[1]: VMware SVGA 3D (software=false, vendor=0x15AD, device=0x0405)
+DXGI_ADAPTER[2]: Microsoft Basic Render Driver (software=true, vendor=0x1414, device=0x008C)
+D3D11_HARDWARE_DEVICE: AVAILABLE hr=0x00000000 feature_level=0xB000 adapter=VMware SVGA 3D
+D3D11_HARDWARE_CLEAR_READBACK: PASS hr=0x00000000 feature_level=0xB000 pixel_BGRA=191,128,64,255
+D3D11_WARP_DEVICE: PASS hr=0x00000000 feature_level=0xB100 adapter=Microsoft Basic Render Driver
+D3D11_WARP_CLEAR_READBACK: PASS hr=0x00000000 feature_level=0xB100 pixel_BGRA=191,128,64,255
+RESULT: PASS (Direct3D 11 WARP software rendering; no hardware GPU required)

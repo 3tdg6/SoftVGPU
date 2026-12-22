@@ -1,0 +1,52 @@
+﻿23:17:38.119 ACTION bind VMware video device to Microsoft Basic Display Driver (simulates uninstalling the VMware Tools display driver)
+23:17:40.320   Updating drivers for PCI\VEN_15AD&DEV_0405&SUBSYS_040515AD&REV_00 from C:\Windows\INF\display.inf.
+23:17:40.336   Drivers installed successfully.
+23:17:40.350 BASIC_BIND exit=0
+23:17:40.885 PARKED=True
+23:17:49.397 STATUS exit=0
+23:17:49.419 STATUS Mode        : Basic Display single-screen + Mesa CPU renderers (OpenGL/Vulkan); CpuGraphics display is parked.
+23:17:49.422 STATUS Display adapter: Error (parked by Display Guard)  CpuGraphics Virtual Display Adapter  [ROOT\DISPLAY\0000]  driver=1.0.0.0 problem=22
+23:17:49.425 STATUS Active desktop displays: 1 (expected 1 while Display Guard has CpuGFX parked; 2 normally)
+23:17:49.427 STATUS Display Guard: state=Running; process=True; parked=True
+23:17:49.429 STATUS   No usable WDDM hardware display driver; Basic Display single-screen + Mesa mode.
+23:17:49.432 STATUS Last verification: passed=True  mode=virtual-display  C:\ProgramData\CpuGraphics\verification\verify-20261221-224243\results.json
+23:17:57.816 VERIFY exit=0
+23:17:57.834 VERIFY     "PASS: Vulkan offscreen shader output blue cell(0,0)",
+23:17:57.837 VERIFY     "PASS: Vulkan offscreen shader output orange cell(1,0)",
+23:17:57.839 VERIFY     "PASS: Vulkan created a Win32 swap-chain",
+23:17:57.840 VERIFY     "PASS: Vulkan swap-chain shader frame 0 matches checkerboard",
+23:17:57.842 VERIFY     "PASS: Vulkan swap-chain shader frame 1 matches checkerboard",
+23:17:57.844 VERIFY     "PASS: Vulkan Lavapipe presented swap-chain frames on Win32 surface"
+23:17:57.846 VERIFY   ],
+23:17:57.849 VERIFY   "error": ""
+23:17:57.851 VERIFY }
+23:17:57.853 VERIFY   ],
+23:17:57.854 VERIFY   "passed": true
+23:17:57.856 VERIFY }
+23:17:57.860 VERIFY 
+23:17:57.861 VERIFY [opengl] PASSED
+23:17:57.863 VERIFY 
+23:17:57.865 VERIFY [vulkan] PASSED
+23:17:57.867 VERIFY 
+23:17:57.868 VERIFY CpuGraphics verification summary (Basic Display single-screen + Mesa):
+23:17:57.887 VERIFY   opengl: PASS (llvmpipe (LLVM 23.1.7, 256 bits))
+23:17:57.891 VERIFY   vulkan: PASS (llvmpipe (LLVM 23.1.7, 256 bits))
+23:17:57.893 VERIFY   Mode: basic-display-mesa
+23:17:57.894 VERIFY   Results: C:\Users\a\Documents\deepseek-harness\default-workspace\cpu-gfx\logs\basicdisplay-acceptance-02-sim-uninstalled\verify\results.json
+23:17:57.898 VERIFY DXGI_ADAPTER[0]: Microsoft Basic Render Driver (software=false, vendor=0x1414, device=0x008C)
+23:17:57.900 VERIFY DXGI_ADAPTER[1]: Microsoft Basic Render Driver (software=true, vendor=0x1414, device=0x008C)
+23:17:57.902 VERIFY D3D11_HARDWARE_DEVICE: AVAILABLE hr=0x00000000 feature_level=0xB100 adapter=Microsoft Basic Render Driver
+23:17:57.904 VERIFY D3D11_HARDWARE_CLEAR_READBACK: PASS hr=0x00000000 feature_level=0xB100 pixel_BGRA=191,128,64,255
+23:17:57.908 VERIFY D3D11_WARP_DEVICE: PASS hr=0x00000000 feature_level=0xB100 adapter=Microsoft Basic Render Driver
+23:17:57.909 VERIFY D3D11_WARP_CLEAR_READBACK: PASS hr=0x00000000 feature_level=0xB100 pixel_BGRA=191,128,64,255
+23:17:57.911 VERIFY RESULT: PASS (Direct3D 11 WARP software rendering; no hardware GPU required)
+23:17:57.915 VERIFY   d3d11-warp: PASS (Direct3D 11 WARP software device + clear/readback)
+23:17:57.919 VERIFY_MODE=basic-display-mesa
+23:17:57.985 VERIFY_GL=True VERIFY_VK=True VERIFY_DISPLAY=Microsoft Basic Display Adapter VERIFY_DISPLAY_COUNT=1
+23:17:57.992 VERIFY_D3D=RESULT: PASS (Direct3D 11 WARP software rendering; no hardware GPU required)
+23:17:57.995 ACTION re-enable VMware SVGA 3D and restore normal mode
+23:17:57.997 ACTION restore VMware SVGA 3D display driver from the DriverStore
+23:17:59.015   recovery Updating drivers for PCI\VEN_15AD&DEV_0405&SUBSYS_040515AD&REV_00 from C:\Windows\System32\DriverStore\FileRepository\vm3d.inf_amd64_eba3f0b96d8538e4\vm3d.inf.
+23:17:59.027   recovery Drivers installed successfully.
+23:18:12.508 RESTORED display=[OK:CpuGraphics Virtual Display Adapter; OK:VMware SVGA 3D] parked=False
+23:18:12.515 DONE

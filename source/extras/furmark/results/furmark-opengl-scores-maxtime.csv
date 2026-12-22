@@ -1,0 +1,7 @@
+date,demo,platform,vendor,renderer,api_version,width,height,fullscreen,antialiasing,max_time,frames,max_gpu_temp,avg_fps,min_fps,max_fps
+2026.12.21@21:33:33,furmark-gl,Windows 64-bit,Mesa,llvmpipe (LLVM 23.1.7, 256 bits),OpenGL 4.6 (Compatibility Profile) Mesa 26.3.2 (git-fe31263565),640,360,NO,Off,4,2,-1,0,0,2
+2026.12.21@21:41:36,furmark-gl,Windows 64-bit,Mesa,llvmpipe (LLVM 23.1.7, 256 bits),OpenGL 4.6 (Compatibility Profile) Mesa 26.3.2 (git-fe31263565),960,540,NO,Off,25,8,-1,0,0,2
+2026.12.21@21:45:31,furmark-gl,Windows 64-bit,Mesa,llvmpipe (LLVM 23.1.7, 256 bits),OpenGL 4.6 (Compatibility Profile) Mesa 26.3.2 (git-fe31263565),640,360,NO,Off,8,3,-1,0,0,2
+2026.12.21@21:46:35,furmark-gl,Windows 64-bit,Mesa,llvmpipe (LLVM 23.1.7, 256 bits),OpenGL 4.6 (Compatibility Profile) Mesa 26.3.2 (git-fe31263565),640,360,NO,Off,8,3,-1,0,0,2
+2026.12.21@21:47:22,furmark-gl,Windows 64-bit,Mesa,llvmpipe (LLVM 23.1.7, 256 bits),OpenGL 4.6 (Compatibility Profile) Mesa 26.3.2 (git-fe31263565),640,360,NO,Off,12,5,-1,0,0,2
+2026.12.21@21:48:10,furmark-gl,Windows 64-bit,Mesa,llvmpipe (LLVM 23.1.7, 256 bits),OpenGL 4.6 (Compatibility Profile) Mesa 26.3.2 (git-fe31263565),960,540,NO,Off,24,8,-1,0,0,2

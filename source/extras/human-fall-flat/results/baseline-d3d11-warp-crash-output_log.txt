@@ -1,0 +1,2486 @@
+Initialize engine version: 2017.4.13f1 (6902ad48015d)
+GfxDevice: creating device client; threaded=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Microsoft Basic Render Driver (ID=0x8c)
+    Vendor:   Microsoft
+    VRAM:     4095 MB
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.087 seconds
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeOSX' - Pass 'FLIP_RGBARECT_TO_RGBA' has no vertex shader
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeOSX' - Setting to default shader.
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+d3d11: failed to create 2D texture shader resource view id=671 [D3D error was 8007000e]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture shader resource view id=677 [D3D error was 8007000e]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture shader resource view id=681 [D3D error was 8007000e]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture shader resource view id=683 [D3D error was 8007000e]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture shader resource view id=687 [D3D error was 8007000e]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=691 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=691 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=693 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=693 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=695 width=1024 height=1024 mips=11 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=695 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=697 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=697 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=699 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=699 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=701 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=701 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=703 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=703 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=705 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=705 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=707 width=1920 height=1080 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=707 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=709 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=709 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=711 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=711 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=713 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=713 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=715 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=715 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=717 width=1024 height=576 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=717 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=719 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=719 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=721 width=512 height=512 mips=10 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=721 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=723 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=723 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=725 width=16 height=16 mips=5 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=725 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=727 width=512 height=512 mips=10 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=727 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=729 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=729 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=731 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=731 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=733 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=733 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=735 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=735 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=737 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=737 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=739 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=739 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=741 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=741 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=743 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=743 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=745 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=745 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=747 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=747 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=749 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=749 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=751 width=256 height=256 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=751 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=753 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=753 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=755 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=755 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=757 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=757 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=759 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=759 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=761 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=761 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=763 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=763 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=765 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=765 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=767 width=512 height=512 mips=10 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=767 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=769 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=769 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=771 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=771 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=773 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=773 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=775 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=775 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=777 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=777 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=779 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=779 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=781 width=160 height=560 mips=1 dxgifmt=28 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=781 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=783 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=783 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=785 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=785 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=787 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=787 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=789 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=789 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=791 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=791 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=793 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=793 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=795 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=795 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=797 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=797 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=799 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=799 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=801 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=801 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=803 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=803 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=805 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=805 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=807 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=807 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=809 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=809 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=811 width=1920 height=1080 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=811 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=813 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=813 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=815 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=815 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=817 width=2048 height=2048 mips=12 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=817 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=819 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=819 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=821 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=821 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=823 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=823 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=825 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=825 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=827 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=827 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=829 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=829 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=831 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=831 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=833 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=833 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=835 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=835 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=837 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=837 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=839 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=839 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=841 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=841 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=843 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=843 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=845 width=1024 height=468 mips=1 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=845 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=847 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=847 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=849 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=849 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=851 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=851 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=853 width=1920 height=1080 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=853 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=855 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=855 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=857 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=857 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=859 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=859 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=861 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=861 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=863 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=863 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=865 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=865 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=867 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=867 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=869 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=869 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=871 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=871 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=873 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=873 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=875 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=875 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=877 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=877 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=879 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=879 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=881 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=881 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=883 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=883 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=885 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=885 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=887 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=887 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=889 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=889 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=891 width=64 height=64 mips=7 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=891 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=893 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=893 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=895 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=895 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=897 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=897 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=899 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=899 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=901 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=901 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=903 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=903 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=905 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=905 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=907 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=907 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=909 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=909 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=911 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=911 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=913 width=1024 height=1024 mips=11 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=913 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=915 width=1024 height=1024 mips=11 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=915 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=917 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=917 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=919 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=919 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=921 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=921 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=923 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=923 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=925 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=925 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=927 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=927 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=929 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=929 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=931 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=931 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=933 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=933 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=935 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=935 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=937 width=1024 height=1024 mips=11 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=937 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=939 width=512 height=512 mips=10 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=939 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=941 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=941 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=943 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=943 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=945 width=1024 height=576 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=945 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=947 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=947 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=949 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=949 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=951 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=951 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=953 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=953 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=955 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=955 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=957 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=957 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=959 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=959 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=961 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=961 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=963 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=963 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=965 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=965 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=967 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=967 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=969 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=969 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=971 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=971 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=973 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=973 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=975 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=975 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=977 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=977 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=979 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=979 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=981 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=981 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=983 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=983 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=985 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=985 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=987 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=987 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=989 width=1024 height=576 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=989 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=991 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=991 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=993 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=993 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=995 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=995 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=997 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=997 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=999 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=999 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1001 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1001 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1003 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1003 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1005 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1005 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1007 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1007 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1009 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1009 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1011 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1011 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1013 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1013 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1015 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1015 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1017 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1017 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1019 width=1024 height=576 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1019 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1021 width=512 height=512 mips=10 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1021 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1023 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1023 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1025 width=256 height=256 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1025 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1027 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1027 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1029 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1029 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1031 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1031 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1033 width=512 height=512 mips=10 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1033 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1035 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1035 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1037 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1037 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1039 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1039 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1041 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1041 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1043 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1043 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1045 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1045 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1047 width=64 height=64 mips=7 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1047 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1049 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1049 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1051 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1051 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1053 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1053 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1055 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1055 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1057 width=1920 height=1080 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1057 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1059 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1059 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1061 width=1024 height=1024 mips=11 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1061 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1063 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1063 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1065 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1065 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1067 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1067 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1069 width=1024 height=1024 mips=11 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1069 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1071 width=1024 height=576 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1071 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1073 width=1920 height=1080 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1073 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1075 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1075 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1077 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1077 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1079 width=1024 height=576 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1079 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1081 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1081 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1085 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1085 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1087 width=1024 height=1024 mips=11 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1087 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1091 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1091 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1093 width=512 height=512 mips=10 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1093 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1095 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1095 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1097 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1097 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1099 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1099 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1101 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1101 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1103 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1103 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1105 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1105 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1107 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1107 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1109 width=64 height=64 mips=1 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1109 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1111 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1111 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1113 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1113 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1115 width=512 height=512 mips=1 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1115 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1117 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1117 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1119 width=512 height=512 mips=10 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1119 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1121 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1121 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1123 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1123 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1125 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1125 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1127 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1127 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+DynamicHeapAllocator allocation probe 1 failed - Could not get memory for large allocation 40924856.
+DynamicHeapAllocator allocation probe 2 failed - Could not get memory for large allocation 40924856.
+DynamicHeapAllocator allocation probe 3 failed - Could not get memory for large allocation 40924856.
+DynamicHeapAllocator allocation probe 4 failed - Could not get memory for large allocation 40924856.
+DynamicHeapAllocator out of memory - Could not get memory for large allocation 40924856!
+Could not allocate memory: System out of memory!
+Trying to allocate: 40924856B with 16 alignment. MemoryLabel: FMODSample
+Allocation happend at: Line:217 in 
+Memory overview
+
+[ ALLOC_DEFAULT ] used: 361663729B | peak: 0B | reserved: 384270461B 
+[ ALLOC_TEMP_JOB ] used: 0B | peak: 0B | reserved: 1048576B 
+[ ALLOC_TEMP_BACKGROUND_JOB ] used: 0B | peak: 0B | reserved: 1048576B 
+[ ALLOC_GFX ] used: 52799328B | peak: 0B | reserved: 57845184B 
+[ ALLOC_CACHEOBJECTS ] used: 2696000B | peak: 0B | reserved: 10485760B 
+[ ALLOC_TYPETREE ] used: 0B | peak: 0B | reserved: 0B 
+[ ALLOC_PROFILER ] used: 0B | peak: 0B | reserved: 0B 
+[ ALLOC_TEMP_THREAD ] used: 193616B | peak: 0B | reserved: 5177344B 
+d3d11: failed to create 2D texture id=1129 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+Could not allocate memory: System out of memory!
+Trying to allocate: 40924856B with 16 alignment. MemoryLabel: FMODSample
+Allocation happend at: Line:217 in 
+Memory overview
+
+[ ALLOC_DEFAULT ] used: 361663729B | peak: 0B | reserved: 384270461B 
+[ ALLOC_TEMP_JOB ] used: 0B | peak: 0B | reserved: 1048576B 
+[ ALLOC_TEMP_BACKGROUND_JOB ] used: 0B | peak: 0B | reserved: 1048576B 
+[ ALLOC_GFX ] used: 52799328B | peak: 0B | reserved: 57845184B 
+[ ALLOC_CACHEOBJECTS ] used: 2696000B | peak: 0B | reserved: 10485760B 
+[ ALLOC_TYPETREE ] used: 0B | peak: 0B | reserved: 0B 
+[ ALLOC_PROFILER ] used: 0B | peak: 0B | reserved: 0B 
+[ ALLOC_TEMP_THREAD ] used: 193616B | peak: 0B | reserved: 5177344B 
+
+ 
+(Filename:  Line: 1090)
+
+d3d11: failed to create 2D texture shader resource view id=1129 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+Crash!!!
+d3d11: failed to create 2D texture id=1131 width=512 height=512 mips=10 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1131 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1133 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1133 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1135 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1135 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1137 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1137 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+  ERROR: Error while initializing dbghelp.dll, GetLastError: '操作成功完成。
+' (Address: 00000000)
+
+========== OUTPUTING STACK TRACE ==================
+
+  ERROR: Error while initializing dbghelp.dll, GetLastError: '操作成功完成。
+' (Address: 00000000)
+
+========== END OF STACKTRACE ===========
+
+**** Crash! ****
+d3d11: failed to create 2D texture id=1139 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1139 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1141 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1141 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1143 width=2048 height=2048 mips=12 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1143 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1145 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1145 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1147 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1147 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1149 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1149 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1151 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1151 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1153 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1153 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1155 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1155 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1157 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1157 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1159 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1159 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1161 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1161 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1163 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1163 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1165 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1165 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1167 width=64 height=64 mips=1 dxgifmt=65 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1167 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1169 width=512 height=512 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1169 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1171 width=2048 height=2048 mips=1 dxgifmt=72 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1171 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+
+d3d11: failed to create 2D texture id=1173 width=1024 height=1024 mips=11 dxgifmt=78 [D3D error was 887a0005]
+
+ 
+(Filename:  Line: 478)
+
+d3d11: failed to create 2D texture shader resource view id=1173 [D3D error was 80070057]
+
+ 
+(Filename:  Line: 497)
+

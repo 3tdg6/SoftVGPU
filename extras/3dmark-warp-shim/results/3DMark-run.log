@@ -1,0 +1,83 @@
+12:43:31.597  INFO   _____ ____  __  __            _    
+12:43:31.611  INFO  |___ /|  _ \|  \/  | __ _ _ __| | __
+12:43:31.611  INFO    |_ \| | | | |\/| |/ _` | '__| |/ /
+12:43:31.611  INFO   ___) | |_| | |  | | (_| | |  |   < 
+12:43:31.611  INFO  |____/|____/|_|  |_|\__,_|_|  |_|\_\
+12:43:31.611  INFO Starting 3DMark v2.32.8919 s64
+12:43:59.032  INFO Moved license key 3DM-ICF-******************A34UD from registry path Software\Futuremark\3DMark to path Software\UL\3DMark
+12:43:59.336  INFO initializing Steam service
+12:43:59.391  INFO got Steam region world
+12:43:59.641  INFO got Steam language schinese
+12:44:00.124  WARN failed to read application settings, reverting to default.
+12:54:26.330  INFO   _____ ____  __  __            _    
+12:54:26.346  INFO  |___ /|  _ \|  \/  | __ _ _ __| | __
+12:54:26.346  INFO    |_ \| | | | |\/| |/ _` | '__| |/ /
+12:54:26.346  INFO   ___) | |_| | |  | | (_| | |  |   < 
+12:54:26.346  INFO  |____/|____/|_|  |_|\__,_|_|  |_|\_\
+12:54:26.347  INFO Starting 3DMark v2.32.8919 s64
+12:54:41.162  INFO Moved license key 3DM-ICF-******************A34UD from registry path Software\Futuremark\3DMark to path Software\UL\3DMark
+12:54:41.503  INFO initializing Steam service
+12:54:41.537  INFO got Steam region world
+12:54:41.785  INFO got Steam language schinese
+14:20:24.238  INFO   _____ ____  __  __            _    
+14:20:24.255  INFO  |___ /|  _ \|  \/  | __ _ _ __| | __
+14:20:24.255  INFO    |_ \| | | | |\/| |/ _` | '__| |/ /
+14:20:24.255  INFO   ___) | |_| | |  | | (_| | |  |   < 
+14:20:24.255  INFO  |____/|____/|_|  |_|\__,_|_|  |_|\_\
+14:20:24.255  INFO Starting 3DMark v2.32.8919 s64
+14:22:25.990  INFO   _____ ____  __  __            _    
+14:22:26.028  INFO  |___ /|  _ \|  \/  | __ _ _ __| | __
+14:22:26.028  INFO    |_ \| | | | |\/| |/ _` | '__| |/ /
+14:22:26.028  INFO   ___) | |_| | |  | | (_| | |  |   < 
+14:22:26.029  INFO  |____/|____/|_|  |_|\__,_|_|  |_|\_\
+14:22:26.029  INFO Starting 3DMark v2.32.8919 s64
+14:22:57.655  INFO Moved license key 3DM-ICF-******************A34UD from registry path Software\Futuremark\3DMark to path Software\UL\3DMark
+14:22:58.065  INFO initializing Steam service
+14:22:58.135  INFO got Steam region world
+14:22:58.382  INFO got Steam language schinese
+14:25:09.946  INFO trying to install dlc 3DMark Time Spy upgrade
+14:54:54.161  INFO   _____ ____  __  __            _    
+14:54:54.175  INFO  |___ /|  _ \|  \/  | __ _ _ __| | __
+14:54:54.175  INFO    |_ \| | | | |\/| |/ _` | '__| |/ /
+14:54:54.176  INFO   ___) | |_| | |  | | (_| | |  |   < 
+14:54:54.176  INFO  |____/|____/|_|  |_|\__,_|_|  |_|\_\
+14:54:54.176  INFO Starting 3DMark v2.32.8919 s64
+14:55:20.575  INFO Moved license key 3DM-ICF-******************A34UD from registry path Software\Futuremark\3DMark to path Software\UL\3DMark
+14:55:20.909  INFO initializing Steam service
+14:55:20.931  INFO got Steam region world
+14:55:21.180  INFO got Steam language schinese
+15:07:04.487  INFO   _____ ____  __  __            _    
+15:07:04.531  INFO  |___ /|  _ \|  \/  | __ _ _ __| | __
+15:07:04.531  INFO    |_ \| | | | |\/| |/ _` | '__| |/ /
+15:07:04.531  INFO   ___) | |_| | |  | | (_| | |  |   < 
+15:07:04.531  INFO  |____/|____/|_|  |_|\__,_|_|  |_|\_\
+15:07:04.531  INFO Starting 3DMark v2.32.8919 s64
+15:07:30.170  INFO Moved license key 3DM-ICF-******************A34UD from registry path Software\Futuremark\3DMark to path Software\UL\3DMark
+15:07:30.497  INFO initializing Steam service
+15:07:30.536  INFO got Steam region world
+15:07:30.786  INFO got Steam language schinese
+15:21:42.904  INFO   _____ ____  __  __            _    
+15:21:42.918  INFO  |___ /|  _ \|  \/  | __ _ _ __| | __
+15:21:42.918  INFO    |_ \| | | | |\/| |/ _` | '__| |/ /
+15:21:42.918  INFO   ___) | |_| | |  | | (_| | |  |   < 
+15:21:42.918  INFO  |____/|____/|_|  |_|\__,_|_|  |_|\_\
+15:21:42.918  INFO Starting 3DMark v2.32.8919 s64
+15:21:58.456  INFO Moved license key 3DM-ICF-******************A34UD from registry path Software\Futuremark\3DMark to path Software\UL\3DMark
+15:21:58.778  INFO initializing Steam service
+15:21:58.793  INFO got Steam region world
+15:21:59.038  INFO got Steam language schinese
+15:22:28.217  INFO starting benchmark TIME_SPY_PERFORMANCE
+15:22:37.799  INFO Fetching Time Spy key
+15:22:39.240  INFO got Steam authentication ticket FAAAABiTSWeoKydohIOVHAEAEAG2HiprGAAAAAEAAAAFAAAA2YrmxQ/r/YRo9hkAAQAAACQBAACkAAAABAAAAISDlRwBABABamoDAN5A/nKLmRCsAAAAAHX4KWv1p0VrAQBn7gQAEwBsagMAAAAIAQYAAAByIwYAAACmNQYAAACwNQYAAAAoNgYAAAAKiwYAAADlkQcAAADmkQcAAADnkQcAAADokQcAAAB2fAgAAAAAeRMAAACw3hYAAACx3hYAAABiPhkAAABUTCMAAACsICkAAACeJTwAAAAAAGVm4uDxUrzkNl6tfQrpbPGukt6ZrK2ezzgL6lxOy8Cf5WmYGZ8YT3D39005Rvbzu086x0/N6Se+CxguMscqnWLkOId9/YN5s5jKUF33hVZOybcDIvPxUjgN9g/VwpwWIhEiCfjQ81ErKZsHlEd/W6vz66SGi4YOfMRdLGR4R5lb
+15:22:40.544  INFO Running benchmark, system scan included, and monitoring included
+15:22:48.780  INFO Begin workload set Time Spy Graphics Test 1 Performance
+15:25:25.627  INFO End workload set Time Spy Graphics Test 1 Performance
+15:25:26.226  INFO Begin workload set Time Spy Graphics Test 2 Performance
+15:28:32.780  INFO End workload set Time Spy Graphics Test 2 Performance
+15:28:33.343  INFO Begin workload set Time Spy Cpu Test Performance
+15:36:54.990  INFO End workload set Time Spy Cpu Test Performance
+15:36:56.880  INFO Benchmark completed.
+15:36:58.137  INFO collecting nvapi data
+15:37:00.934  INFO Wrote result to C:\Users\a\Documents\3DMark\3DMark-TimeSpy-0-20261222153657.3dmark-result
+15:37:01.900  INFO GAMEDATA NOT SHOWING BECAUSE: {"graphicsScore":0,"physicsScore":0}
+15:37:03.472  INFO Handling score based achievement for result f50da4b6-8f5a-4422-b5f0-a8f46931961d: test = TIME_SPY, type = , percentile = 0.0, message = CPU and/or GPU was not identified

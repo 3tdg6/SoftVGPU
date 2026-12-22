@@ -1,0 +1,132 @@
+﻿{
+    "schemaVersion":  1,
+    "generatedAt":  "2026-12-21T20:43:37.1155781+08:00",
+    "platform":  "Windows 11 x64",
+    "toolchain":  {
+                      "MSVC":  "14.44.35207",
+                      "cl":  "19.44.35230",
+                      "WindowsSDK_CPP":  "10.0.26100.9457",
+                      "WDK":  "10.0.26100.6584",
+                      "VulkanHeaders":  "vulkan-sdk-1.4.370.0",
+                      "glslang":  "16.7.0"
+                  },
+    "downloads":  [
+                      {
+                          "name":  "mesa3d-26.3.2-release-msvc.7z",
+                          "url":  "https://github.com/pal1000/mesa-dist-win/releases/download/26.3.2/mesa3d-26.3.2-release-msvc.7z",
+                          "sha256":  "c84f03ab5732298821e9d72c9d459f5301a1f1a98ce9a195f0e5fabfc8056d08",
+                          "size":  66302820,
+                          "extractTo":  "vendor\\mesa"
+                      },
+                      {
+                          "name":  "Microsoft.Windows.WDK.x64.10.0.26100.6584.nupkg",
+                          "url":  "https://api.nuget.org/v3-flatcontainer/microsoft.windows.wdk.x64/10.0.26100.6584/microsoft.windows.wdk.x64.10.0.26100.6584.nupkg",
+                          "sha256":  "c393d03dfb640b5c92f546b32f6770ef68cd3aaf691956e7d66d8e2c28a1b55e",
+                          "size":  110872506,
+                          "extractTo":  "vendor\\wdk"
+                      },
+                      {
+                          "name":  "microsoft.windows.sdk.cpp.10.0.26100.9457.nupkg",
+                          "url":  "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.26100.9457/microsoft.windows.sdk.cpp.10.0.26100.9457.nupkg",
+                          "sha256":  "1c8b332abba402808880ddba4d70e663f834ded44cf4771a2c191e9485e7cdcd",
+                          "size":  160635998,
+                          "extractTo":  "vendor\\microsoft.windows.sdk.cpp"
+                      },
+                      {
+                          "name":  "microsoft.windows.sdk.cpp.x64.10.0.26100.9457.nupkg",
+                          "url":  "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp.x64/10.0.26100.9457/microsoft.windows.sdk.cpp.x64.10.0.26100.9457.nupkg",
+                          "sha256":  "52bd17c63d3b6d268f385c358f34d0eb595b9c1deb3273855abd2ec5c095d132",
+                          "size":  52996057,
+                          "extractTo":  "vendor\\microsoft.windows.sdk.cpp.x64"
+                      },
+                      {
+                          "name":  "Vulkan-Headers.zip",
+                          "url":  "https://codeload.github.com/KhronosGroup/Vulkan-Headers/zip/refs/tags/vulkan-sdk-1.4.370.0",
+                          "sha256":  "fb72bd3129c0c6618b69e997c9bbd2fb5482fe056933beee256575c2ebde72c8",
+                          "size":  3500317,
+                          "extractTo":  "vendor\\vulkan-headers\\Vulkan-Headers-vulkan-sdk-1.4.370.0"
+                      },
+                      {
+                          "name":  "glslang-16.7.0-windows-x86_64-release.zip",
+                          "url":  "https://github.com/KhronosGroup/glslang/releases/download/16.7.0/glslang-16.7.0-windows-x86_64-release.zip",
+                          "sha256":  "33ac52645145fe2f31f4d7bd451d9b5b8843a38d43efb8945aab49cc9fe28ae1",
+                          "size":  12715291,
+                          "extractTo":  "vendor\\glslang"
+                      },
+                      {
+                          "name":  "PortableBuildTools.exe",
+                          "url":  "https://github.com/Data-Oriented-House/PortableBuildTools/releases/download/v2.10.2/PortableBuildTools.exe",
+                          "sha256":  "f9655d514eb0e0b7cbfcbe43b0c1a3b82671e5f705059b1ccd70442415b3898e",
+                          "size":  122368,
+                          "extractTo":  "vendor\\msvc via CLI"
+                      },
+                      {
+                          "name":  "7zr.exe",
+                          "url":  "https://www.7-zip.org/a/7zr.exe",
+                          "sha256":  "256feca8e274e5da655e2a284fabafd9f554365eb164862089dacd4e8276d282",
+                          "size":  602624,
+                          "extractTo":  "tools\\7zr.exe (not redistributed)"
+                      }
+                  ],
+    "outputs":  {
+                    "runtime":  [
+                                    {
+                                        "file":  "vulkan_lvp.dll",
+                                        "version":  "Mesa 26.3.2 (pal1000 MSVC release)",
+                                        "sha256":  "c981b7be7ee0420a0b12c30a0fdf6fb6c7132ff38490220736a3822736c1a1bd"
+                                    },
+                                    {
+                                        "file":  "lvp_icd.x86_64.json",
+                                        "version":  "Mesa 26.3.2 (pal1000 MSVC release)",
+                                        "sha256":  "88e3d37e12ed0947950ee39416f3395bd17cd86d3e18f69d4f834bb0716b082b"
+                                    },
+                                    {
+                                        "file":  "libgallium_wgl.dll",
+                                        "version":  "Mesa 26.3.2 (pal1000 MSVC release)",
+                                        "sha256":  "147042aa7180b59697a026632c6e69f0a041a74d041a68332d281f787435f4cf"
+                                    },
+                                    {
+                                        "file":  "opengl32.dll",
+                                        "version":  "Mesa 26.3.2 (pal1000 MSVC release)",
+                                        "sha256":  "3dee2306041540295002b30bb483ef6f48e34560426ce4d0eb56775e7c81fb87"
+                                    },
+                                    {
+                                        "file":  "libEGL.dll",
+                                        "version":  "Mesa 26.3.2 (pal1000 MSVC release)",
+                                        "sha256":  "e80377651c4e9a727506d39f6e1d1d6fbf02181ed556528762248ea42d0f016c"
+                                    },
+                                    {
+                                        "file":  "libGLESv2.dll",
+                                        "version":  "Mesa 26.3.2 (pal1000 MSVC release)",
+                                        "sha256":  "65a432cfbfe6fc093e0f90b5306b43fb06bcb4d715dedfe10a7b2e8a6818544c"
+                                    },
+                                    {
+                                        "file":  "libGLESv1_CM.dll",
+                                        "version":  "Mesa 26.3.2 (pal1000 MSVC release)",
+                                        "sha256":  "8e91a4bbef86ff7f6e77510ae5b0d49a1a9baf9fb44ad57a6a6ee343b3283df2"
+                                    }
+                                ],
+                    "driver":  [
+                                   {
+                                       "file":  "cpugraphicsvirtualdisplay.cat",
+                                       "sha256":  "1fae06fbb9479eadad8219695fd2bddfd8725f8e55a68ac558c16e4286fab7a9",
+                                       "size":  2967
+                                   },
+                                   {
+                                       "file":  "CpuGraphicsVirtualDisplay.cer",
+                                       "sha256":  "446bc1cf1e30c2de8fea8850e0401091749a2377dfafba9e8fa332757fd54da8",
+                                       "size":  1062
+                                   },
+                                   {
+                                       "file":  "CpuGraphicsVirtualDisplay.dll",
+                                       "sha256":  "5b4d60948bd0a34e91ca73908e281b6cd33791dce54b21bd870941c1eff2d4a7",
+                                       "size":  131880
+                                   },
+                                   {
+                                       "file":  "CpuGraphicsVirtualDisplay.inf",
+                                       "sha256":  "e3c48b7145bcd963833db17ae235c50109b0c4143b5974e7bcafe4ff1d6fde05",
+                                       "size":  1958
+                                   }
+                               ]
+                }
+}

@@ -1,0 +1,70 @@
+(21:48:27:947)	FurMark 2.11.0.4 (build: Oct 26 2026@16:22:04)
+(21:48:27:947)	(c)2007-2026 Geeks3D
+(21:48:27:947)	homepage: https://www.geeks3d.com/furmark/
+(21:48:27:947)	discord server : https://geeks3d.com/discord/
+(21:48:27:947)	FurMark (GeeXLab engine) initialization...
+(21:48:27:947)	command line: C:\Users\a\Documents\deepseek-harness\default-workspace\cpu-gfx\furmark\app\FurMark_win64\furmark.exe --demo furmark-vk --width 960 --height 540 --max-time 24 --vsync 0 --print-render-speed --disable-demo-options 
+(21:48:27:947)	FurMark home directory: C:\Users\a\Documents\deepseek-harness\default-workspace\cpu-gfx\furmark\app\FurMark_win64\
+(21:48:27:948)	[stb] STB image loader. Supported formats: *.JPEG, *.PNG, *.TGA, *.BMP, *.PSD, *.GIF, *.HDR, *.PIC
+(21:48:27:948)	[tinyexr] EXR image loader.
+(21:48:27:948)	[lib3ds] Lib3ds loader (core plugin).
+(21:48:27:948)	[ObjLoaderV1] OBJ 3D loader (core plugin).
+(21:48:27:948)	[ObjLoaderV2] OBJ loader based on Tiny OBJ Loader (core plugin).
+(21:48:27:948)	[STL] STL (StereoLithography) 3D loader (core plugin).
+(21:48:27:948)	[glTF] glTF 3D loader (core plugin).
+(21:48:27:948)	[SQLite3] SQLite3 version 3.54.1
+(21:48:27:948)	GraphX Core 0.62.1.0 (codename: Dirac) initialization ok.
+(21:48:27:948)	Windows version: Windows 11 build 26100
+(21:48:27:948)	HW platform type: PC
+(21:48:27:948)	SW platform type: Windows 64-bit
+(21:48:27:952)	[GpuMonitor] Operating system detected: Windows 11 build 26100
+(21:48:27:963)	[GpuMonitor] Num GPUs detected: 2
+(21:48:27:963)	[GpuMonitor] > GPU0
+(21:48:27:963)	[GpuMonitor]   - name: VMware SVGA 3D
+(21:48:27:963)	[GpuMonitor]   - PCI codes: 0x15AD-0x0405
+(21:48:27:963)	[GpuMonitor]   - VBIOS: n/a
+(21:48:27:963)	[GpuMonitor]   - driver: 9.17.9.4 (12-18-2024) GL:C:\WINDOWS\System32\mesadrv.dll
+(21:48:27:963)	[GpuMonitor] > GPU1
+(21:48:27:963)	[GpuMonitor]   - name: CpuGraphics Virtual Display Adapter
+(21:48:27:963)	[GpuMonitor]   - PCI codes: 0x11BB9-0x13CEE
+(21:48:27:963)	[GpuMonitor]   - driver: 1.0.0.0 (12-21-2026)
+(21:48:27:964)	[Vulkan2] Vulkan renderer plugin (Windows, Linux)
+(21:48:28:002)	[Vulkan2] instance API version: 4198400 (Vulkan 1.1)
+(21:48:28:014)	[Vulkan2] [ GPU 0 ]--------------------------------------
+(21:48:28:014)	[Vulkan2] - name: llvmpipe (LLVM 23.1.7, 256 bits)
+(21:48:28:014)	[Vulkan2] - PCI-ID: 10005-   0
+(21:48:28:014)	[Vulkan2] - Vulkan API version: 1.4.363
+(21:48:28:014)	[Vulkan2] - Device extensions: 178
+(21:48:28:127)	FurMark (GeeXLab engine) started ok.
+(21:48:28:127)	system DPI: 96
+(21:48:28:142)	3D window size: 976 x 579
+(21:48:28:193)	current DPI: xdpi(96), ydpi(96) - DPI scale: 1.0
+(21:48:28:194)	[Vulkan2] Vulkan renderer plugin (Windows, Linux)
+(21:48:28:200)	[Vulkan2] instance API version: 4198400 (Vulkan 1.1)
+(21:48:28:204)	[Vulkan2] [ GPU 0 ]--------------------------------------
+(21:48:28:204)	[Vulkan2] - name: llvmpipe (LLVM 23.1.7, 256 bits)
+(21:48:28:204)	[Vulkan2] - PCI-ID: 10005-   0
+(21:48:28:204)	[Vulkan2] - Vulkan API version: 1.4.363
+(21:48:28:204)	[Vulkan2] - Device extensions: 178
+(21:48:28:433)	[ArtifactScanner] Artifact scanner for GPU stability checking.
+(21:48:33:097)	frame 1 ; FPS: 0 ; dt: 0.002 ms ; time: 0.0 sec
+(21:48:36:935)	frame 2 ; FPS: 2 ; dt: 4450.179 ms ; time: 4.5 sec
+(21:48:40:747)	frame 3 ; FPS: 1 ; dt: 3839.764 ms ; time: 8.3 sec
+(21:48:44:627)	frame 4 ; FPS: 1 ; dt: 3810.480 ms ; time: 12.1 sec
+(21:48:48:961)	frame 5 ; FPS: 1 ; dt: 3882.047 ms ; time: 16.0 sec
+(21:48:53:233)	frame 6 ; FPS: 1 ; dt: 4334.109 ms ; time: 20.3 sec
+(21:48:55:980)	[ Demo Quick Stats ]
+(21:48:55:982)	- demo                 : FurMark (VK) (built-in: YES)
+(21:48:55:982)	- renderer             : llvmpipe (LLVM 23.1.7, 256 bits)
+(21:48:55:983)	- 3D API               : Vulkan 1.4.363
+(21:48:55:983)	- resolution           : 960x540
+(21:48:55:984)	- antialiasing         : Off
+(21:48:55:984)	- frames               : 7
+(21:48:55:985)	- duration             : 24587 ms (0d 00:00:24)
+(21:48:55:985)	- FPS (min/avg/max)    : 0 / 0 / 2
+(21:48:55:986)	- GPU 0: VMware SVGA 3D [15AD- 405]
+(21:48:55:986)	- GPU 1: CpuGraphics Virtual Display Adapter [11BB9-13CEE]
+(21:48:55:987)	frame 7 ; FPS: 1 ; dt: 4270.495 ms ; time: 24.6 sec
+(21:48:56:405)	FurMark (GeeXLab engine) is shutting down...
+(21:48:56:422)	GraphX Core stopped ok.
+(21:48:56:422)	FurMark (GeeXLab engine) shutdown ok.

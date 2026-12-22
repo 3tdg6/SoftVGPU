@@ -1,2 +1,12 @@
-# SoftVGPU
-x86 Software Virtual GPU for Windows 11
+A software virtual GPU that adds OpenGL, Vulkan capabilities, and combined with Windows 11's built in translation layer that runs DX12 code on the CPU, this allows for some more games to run in a system with no 3D GPU drivers, although the performance is kinda crappy...
+
+As of December, 2026, two applications are confirmed to (partially) work on the virtual GPU: 3D Mark and Human Fall Flat. In 3D Mark Time Spy's Graphics Test 1 (Windowed mode, 1440p), the software GPU can display the first frame very very slowly, and then it either got stuck or took too long to render the next frame that I gave up and closed it. In Human Fall Flat, the software allows you to get into the main menu, but starting any game will crash it/halt it. The software is tested on a VMWare virtual machine running Windows 11 24H2 LTSC, with 12 CPU cores and 32GB of RAM.
+
+一个支持OpenGL, Vulkan的虚拟显示适配器。和Windows 11自带的用CPU运行Direct X 12的功能相结合，这个软件可以运行在没有3D显卡驱动的情况下运行更多的应用程序，虽然性能堪忧。。。
+
+在2026年12月22日，有两个应用被确认可以（部分）兼容这个虚拟显示适配器： 3D Mark和《人类一败涂地Human Fall Flat》。3D Mark的Time Spy的显卡测试1（在窗口模式，1440p下）可以极其缓慢地渲染出第一帧，之后要么是卡死了，要么是渲染太慢了，然后我在耐心耗尽后把它关闭了。《人类一败涂地Human Fall Flat》可以在低分辨率下进入主界面，但是选择地图后会闪退。测试系统为一个Windows 11 24H2 LTSC的VMWare虚拟机，配有12个处理器核心以及32GB内存。
+
+
+
+
+

@@ -1,0 +1,77 @@
+{
+  "probe": "CpuGraphicsProbe 1.0.0",
+  "generated_utc": "2026-12-21T15:17:08Z",
+  "output_dir": "C:\\Users\\a\\Documents\\deepseek-harness\\default-workspace\\cpu-gfx\\logs\\basicdisplay-acceptance-01\\verify",
+  "displays": [
+    {"adapter": "Microsoft Basic Display Driver", "adapter_name": "\\\\.\\DISPLAY86", "monitor": "Generic Non-PnP Monitor", "monitor_id": "MONITOR\\Default_Monitor\\{4d36e96e-e325-11ce-bfc1-08002be10318}\\0001", "width": 1024, "height": 768, "rect": "0,0,1024,768", "virtual": false}
+  ],
+  "results": [
+{
+  "name": "opengl",
+  "ran": true,
+  "passed": true,
+  "fields": {
+    "display_count": "1",
+    "window_size": "640x480",
+    "window_on_virtual_display": "false",
+    "opengl32_module": "C:\\WINDOWS\\SYSTEM32\\OPENGL32.dll",
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 23.1.7, 256 bits)",
+    "version": "4.6 (Compatibility Profile) Mesa 26.3.2 (git-fe31263565)",
+    "glsl_version": "4.60",
+    "offscreen_ppm_saved": "true",
+    "window_ppm_saved": "true",
+    "desktop_capture_saved": "true"
+  },
+  "checks": [
+    "PASS: OpenGL renderer is Mesa llvmpipe (CPU)",
+    "PASS: OpenGL vendor is Mesa",
+    "PASS: OpenGL version is at least 3.3",
+    "PASS: FBO shader draw produced blue cell(0,0)",
+    "PASS: FBO shader draw produced orange cell(1,0)",
+    "PASS: window default-framebuffer shader draw matches checkerboard"
+  ],
+  "error": ""
+},
+{
+  "name": "vulkan",
+  "ran": true,
+  "passed": true,
+  "fields": {
+    "vulkan_loader_module": "C:\\WINDOWS\\SYSTEM32\\vulkan-1.dll",
+    "physical_device_count": "1",
+    "enumerated_devices": "llvmpipe (LLVM 23.1.7, 256 bits) (type 4)",
+    "device_name": "llvmpipe (LLVM 23.1.7, 256 bits)",
+    "device_type": "CPU",
+    "api_version": "1.4.363",
+    "driver_version_raw": "6803002",
+    "vendor_id": "10005",
+    "device_id": "0000",
+    "window_size": "640x480",
+    "window_on_virtual_display": "false",
+    "graphics_present_queue_family": "0",
+    "offscreen_ppm_saved": "true",
+    "swapchain_size": "640x480",
+    "swapchain_format": "44",
+    "swapchain_present_mode": "2",
+    "swapchain_image_count": "2",
+    "window_ppm_saved": "true",
+    "desktop_capture_saved": "true"
+  },
+  "checks": [
+    "PASS: loader exposes VK_KHR_surface",
+    "PASS: loader exposes VK_KHR_win32_surface",
+    "PASS: Vulkan enumerated a CPU physical device with llvmpipe/Lavapipe name",
+    "PASS: Lavapipe device exposes VK_KHR_swapchain",
+    "PASS: Vulkan offscreen shader output blue cell(0,0)",
+    "PASS: Vulkan offscreen shader output orange cell(1,0)",
+    "PASS: Vulkan created a Win32 swap-chain",
+    "PASS: Vulkan swap-chain shader frame 0 matches checkerboard",
+    "PASS: Vulkan swap-chain shader frame 1 matches checkerboard",
+    "PASS: Vulkan Lavapipe presented swap-chain frames on Win32 surface"
+  ],
+  "error": ""
+}
+  ],
+  "passed": true
+}

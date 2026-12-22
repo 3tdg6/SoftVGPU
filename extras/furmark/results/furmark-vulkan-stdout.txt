@@ -1,0 +1,19 @@
+frame 1 ; FPS: 0 ; dt: 0.002 ms ; time: 0.0 sec
+frame 2 ; FPS: 2 ; dt: 4450.179 ms ; time: 4.5 sec
+frame 3 ; FPS: 1 ; dt: 3839.764 ms ; time: 8.3 sec
+frame 4 ; FPS: 1 ; dt: 3810.480 ms ; time: 12.1 sec
+frame 5 ; FPS: 1 ; dt: 3882.047 ms ; time: 16.0 sec
+frame 6 ; FPS: 1 ; dt: 4334.109 ms ; time: 20.3 sec
+[ Demo Quick Stats ]
+- demo                 : FurMark (VK) (built-in: YES)
+- renderer             : llvmpipe (LLVM 23.1.7, 256 bits)
+- 3D API               : Vulkan 1.4.363
+- resolution           : 960x540
+- antialiasing         : Off
+- frames               : 7
+- duration             : 24587 ms (0d 00:00:24)
+- FPS (min/avg/max)    : 0 / 0 / 2
+- GPU 0: VMware SVGA 3D [15AD- 405]
+- GPU 1: CpuGraphics Virtual Display Adapter [11BB9-13CEE]
+frame 7 ; FPS: 1 ; dt: 4270.495 ms ; time: 24.6 sec
+

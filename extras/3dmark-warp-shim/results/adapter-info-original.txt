@@ -1,0 +1,100 @@
+[{
+"description" : "Microsoft Basic Render Driver",
+"vendorId" : 5140,
+"deviceId" : 140,
+"subSysId" : 0,
+"revision" : 0,
+"adapterUid" : {
+"lowPart" : 44193,
+"highPart" : 0
+},
+"DriverVersion" : "10.0.26100.9278",
+"shaderModel" : "6.6",
+"rayTracingTier" : 11,
+"meshShaderTier" : 10,
+"samplerFeedbackTier" : 100,
+"additionalShadingRatesSupported" : true,
+"shadingRateTier" : 1,
+"shadingRateImageTileSize" : 0,
+"localVideoMemoryBudget" : 16373917696,
+"nonLocalVideoMemoryBudget" : 0,
+"vulkan11Supported" : false,
+"vulkanPipelineRTSupported" : false,
+"vulkanRayQuerySupported" : false,
+"monitors" : [ 
+{
+"deviceId" : "\\?\DISPLAY#Default_Monitor#4&427137e&0&UID0#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}",
+"deviceKey" : "\Registry\Machine\System\CurrentControlSet\Control\Class\{4d36e96e-e325-11ce-bfc1-08002be10318}\0000",
+"deviceString" : "Generic Non-PnP Monitor",
+"attachedToDesktop" : true,
+"primaryDisplay" : true,
+"hdrSupported" : false,
+"maxLuminance" : 270,
+"deviceName" : "\\.\DISPLAY1",
+"width" : 1024,
+"height" : 768
+} ] 
+},
+{
+"description" : "Microsoft Basic Render Driver",
+"vendorId" : 5140,
+"deviceId" : 140,
+"subSysId" : 0,
+"revision" : 0,
+"adapterUid" : {
+"lowPart" : 44384,
+"highPart" : 0
+},
+"DriverVersion" : "10.0.26100.9278",
+"shaderModel" : "6.6",
+"rayTracingTier" : 11,
+"meshShaderTier" : 10,
+"samplerFeedbackTier" : 100,
+"additionalShadingRatesSupported" : true,
+"shadingRateTier" : 1,
+"shadingRateImageTileSize" : 0,
+"localVideoMemoryBudget" : 16373917696,
+"nonLocalVideoMemoryBudget" : 0,
+"vulkan11Supported" : false,
+"vulkanPipelineRTSupported" : false,
+"vulkanRayQuerySupported" : false,
+"monitors" : [ 
+{
+"deviceId" : "\\?\DISPLAY#CPG0C01#1&28a6823a&14&UID256#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}",
+"deviceKey" : "\Registry\Machine\System\CurrentControlSet\Control\Class\{4d36e96e-e325-11ce-bfc1-08002be10318}\0008",
+"deviceString" : "Generic PnP Monitor",
+"attachedToDesktop" : true,
+"primaryDisplay" : false,
+"hdrSupported" : false,
+"maxLuminance" : 270,
+"deviceName" : "\\.\DISPLAY2",
+"width" : 1920,
+"height" : 1080
+} ] 
+},
+{
+"description" : "Microsoft Basic Render Driver",
+"vendorId" : 5140,
+"deviceId" : 140,
+"subSysId" : 0,
+"revision" : 0,
+"adapterUid" : {
+"lowPart" : 69103,
+"highPart" : 0
+},
+"DriverVersion" : "10.0.26100.9278",
+"shaderModel" : "6.6",
+"rayTracingTier" : 11,
+"meshShaderTier" : 10,
+"samplerFeedbackTier" : 100,
+"additionalShadingRatesSupported" : true,
+"shadingRateTier" : 1,
+"shadingRateImageTileSize" : 0,
+"localVideoMemoryBudget" : 16373917696,
+"nonLocalVideoMemoryBudget" : 0,
+"vulkan11Supported" : false,
+"vulkanPipelineRTSupported" : false,
+"vulkanRayQuerySupported" : false,
+"monitors" : [ 
+ ] 
+}]

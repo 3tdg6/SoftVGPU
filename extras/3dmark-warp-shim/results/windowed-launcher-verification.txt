@@ -1,0 +1,33 @@
+3DMark launcher: final automatic windowed-mode verification (2026-12-22, Asia/Shanghai)
+
+Desktop 3DMark.lnk -> C:\ProgramData\CpuGraphics\3DMark.bat
+Helper 3DMarkWindow.ps1 auto-configured Time Spy > Custom > Windowed=Yes
+and left the "Run Custom" button for the user. User clicked it at 18:29:37.
+
+Launcher log (from %TEMP%\CpuGraphics\3DMarkWindow.log):
+2026-12-22 18:29:15.935 config: open Benchmarks
+2026-12-22 18:29:20.024 config: open Time Spy card
+2026-12-22 18:29:22.849 config: open Custom tab
+2026-12-22 18:29:25.506 config: enable Windowed mode
+2026-12-22 18:29:26.937 config: done; waiting for Run Custom and workload
+2026-12-22 18:29:59.469 workload appeared 1024->0 moved 1024,0,3600,1100 -> 0,-30,2576,1070 fg=True
+2026-12-22 18:31:23.841 workload window hidden; returning focus to main
+2026-12-22 18:32:35.054 workload appeared 1024->0 moved 1024,0,3600,1100 -> 0,-30,2576,1070 fg=True
+
+3DMark main log (filtered, ticket lines omitted):
+18:29:36.202  INFO starting benchmark TIME_SPY_CUSTOM
+18:29:49.087  INFO Running benchmark, system scan included, and monitoring included
+18:29:58.766  INFO Begin workload set Time Spy Graphics Test 1 Custom
+18:32:33.635  INFO End workload set Time Spy Graphics Test 1 Custom
+18:32:34.268  INFO Begin workload set Time Spy Graphics Test 2 Custom
+
+Visual verification (physical BasicDisplay, 1024x768):
+  windowed-gt1-on-basicdisplay.png = captured 18:30:23; actual Time Spy Graphics Test 1 museum scene.
+  windowed-gt2-on-basicdisplay.png = captured 18:33:12; actual Time Spy Graphics Test 2 cathedral scene.
+
+  Workload window rect before move: 1024,0,3600,1100 (CpuGraphics DISPLAY2).
+  After move only (SetWindowPos SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE): 0,-30,2576,1070; foreground=True.
+  Helper moved both GT1 (18:29:59) and GT2 (18:32:35) windows automatically.
+  The custom run was stopped after both graphics scenes were confirmed; CPU test and final score were not awaited.
+  A separate follow-up run verified that closing 3DMark also lets the watcher exit; a handle race seen while
+  killing the test was fixed in the installed helper (Get-SafeWindowHandle).

@@ -1,0 +1,68 @@
+<?xml version="1.0" ?>
+<GraphicsDeviceCaps>
+  <Adapter>
+    <DxFeatureLevel>11.0</DxFeatureLevel>
+    <Description>Microsoft Basic Render Driver</Description>
+    <VendorId>5140</VendorId>
+    <DeviceId>140</DeviceId>
+    <SubSysId>0</SubSysId>
+    <Revision>0</Revision>
+    <DedicatedVideoMemory>0</DedicatedVideoMemory>
+    <DedicatedSystemMemory>0</DedicatedSystemMemory>
+    <SharedSystemMemory>17179224064</SharedSystemMemory>
+    <AdapterLuid>0,44193</AdapterLuid>
+    <Flags>0</Flags>
+    <WDDM>1300</WDDM>
+    <Output>
+      <DesktopCoordinates>0,0,1024,768</DesktopCoordinates>
+      <AttachedToDesktop>1</AttachedToDesktop>
+      <Rotation>1</Rotation>
+      <Mode>640,480,64,1,29,1,0</Mode>
+      <Mode>720,480,64,1,29,1,0</Mode>
+      <Mode>720,576,64,1,29,1,0</Mode>
+      <Mode>800,480,64,1,29,1,0</Mode>
+      <Mode>800,600,64,1,29,1,0</Mode>
+      <Mode>854,480,64,1,29,1,0</Mode>
+      <Mode>1024,768,64,1,29,1,0</Mode>
+      <Mode>1152,864,64,1,29,1,0</Mode>
+    </Output>
+  </Adapter>
+  <Adapter>
+    <DxFeatureLevel>11.0</DxFeatureLevel>
+    <Description>Microsoft Basic Render Driver</Description>
+    <VendorId>5140</VendorId>
+    <DeviceId>140</DeviceId>
+    <SubSysId>0</SubSysId>
+    <Revision>0</Revision>
+    <DedicatedVideoMemory>0</DedicatedVideoMemory>
+    <DedicatedSystemMemory>0</DedicatedSystemMemory>
+    <SharedSystemMemory>17179224064</SharedSystemMemory>
+    <AdapterLuid>0,44384</AdapterLuid>
+    <Flags>2</Flags>
+    <WDDM>3200</WDDM>
+    <Output>
+      <DesktopCoordinates>1024,0,2944,1080</DesktopCoordinates>
+      <AttachedToDesktop>1</AttachedToDesktop>
+      <Rotation>1</Rotation>
+      <Mode>1024,768,60,1,29,1,0</Mode>
+      <Mode>1280,720,60,1,29,1,0</Mode>
+      <Mode>1366,768,60,1,29,1,0</Mode>
+      <Mode>1600,900,60,1,29,1,0</Mode>
+      <Mode>1920,1080,60,1,29,1,0</Mode>
+    </Output>
+  </Adapter>
+  <Adapter>
+    <DxFeatureLevel>11.0</DxFeatureLevel>
+    <Description>Microsoft Basic Render Driver</Description>
+    <VendorId>5140</VendorId>
+    <DeviceId>140</DeviceId>
+    <SubSysId>0</SubSysId>
+    <Revision>0</Revision>
+    <DedicatedVideoMemory>0</DedicatedVideoMemory>
+    <DedicatedSystemMemory>0</DedicatedSystemMemory>
+    <SharedSystemMemory>17179224064</SharedSystemMemory>
+    <AdapterLuid>0,69103</AdapterLuid>
+    <Flags>0</Flags>
+    <WDDM>3200</WDDM>
+  </Adapter>
+</GraphicsDeviceCaps>
