@@ -107,14 +107,19 @@ Steam 路径/AppID 223850；后者在 Windows PowerShell 中启动并置前主�
 Time Spy → 自定义基准测试设置并启用 **“启用窗口模式”**，停在“运行自定义”让用户点击。
 后台 watcher 然后把每个已窗口化的 `3DMarkTimeSpy` 窗口只移动（不 resize）到物理 Basic Display，
 并在窗口消失后把主界面置前。当前本机桌面的 `3DMark.lnk` 指向已安装的 `3DMark.bat`；原始
-`3DMark.url` 备份在 ProgramData 的 `backups\shortcuts\`。3DMark 之前要先应用
-`extras\3dmark-warp-shim` 的当前 shim（把 WARP 的 description / FL 改名以通过筛选；默认选
-LUID 44384 / CpuGraphics）。`3DMarkWindow.ps1` 的界面自动化按本机 3DMark 2.32 的固定中文布局
+`3DMark.url` 备份在 ProgramData 的 `backups\shortcuts\`。`extras\3dmark-warp-shim` 的新版
+只暴露 CpuGraphics 显示器所连接的 WARP（原 dxinfo Flags=2 / WDDM 3.2），过滤掉另外两条，
+因此 3DMark/Time Spy 只列出 **1 条** `CpuGraphics Virtual GPU (WARP)` 而不是三条重复项；
+它由 `3DMarkSetup.ps1` 默认应用（重装后自动恢复），有需要可以用
+`cpu-gfx.exe 3dmark restore` 撤回原始 `Microsoft Basic Render Driver` helpers。
+`3DMarkWindow.ps1` 的界面自动化按本机 3DMark 2.32 的固定中文布局
 （基准测试 → Time Spy → 自定义 → 启用窗口模式），Steam 版本更新后布局变化可能需要重调坐标。
 `installer\3DMarkSetup.ps1` 是可重复执行的 3DMark 恢复脚本（`cpu-gfx.exe 3dmark`）：
-设 `cpugraphics` 策略 + 可见拓扑、应用 WARP shim、恢复 `3DMark.lnk`。`install.ps1` 在安装验证后
+设 `cpugraphics` 策略 + 可见拓扑、应用单渲染设备 WARP shim、恢复 `3DMark.lnk`；
+`-RestoreOriginal`（`cpu-gfx.exe 3dmark restore`）恢复原始 helper。`install.ps1` 在安装验证后
 检测 Steam appmanifest，存在 Human Fall Flat / 3DMark 时自动调用相应恢复，因此卸载后重新安装
-也会重新启用 CpuGraphics 并恢复两个游戏启动器；不再需要手动重新运行命令。
+会重新启用 CpuGraphics、恢复两个游戏启动器，并让 Time Spy 检测到恰好 1 条可用的 WARP 渲染设备。
+卸载时 `uninstall.ps1` 会自动撤销 shim，恢复原 helper。
 
 ## 5.1 构建 Display Guard
 

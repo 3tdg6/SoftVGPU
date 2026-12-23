@@ -299,10 +299,10 @@ try {
     # ---- Post-install: reapply game-specific compatibility on this machine ----
     # A fresh install/Display Guard starts in basicdisplay mode, which parks the
     # virtual display because this VM has no working WDDM hardware driver. On a
-    # machine where Human Fall Flat and/or 3DMark are installed, run their tested
-    # setup now: cpugraphics policy + visible topology + app-local Mesa/shim +
-    # desktop launchers. This makes uninstall -> reinstall from the ZIP restore
-    # the working state without manual commands.
+    # machine where Human Fall Flat and/or 3DMark are installed, restore their
+    # tested setup: cpugraphics policy + visible topology + app-local Mesa +
+    # desktop launchers. 3DMarkSetup applies the refined single-render-device
+    # WARP shim (one usable Time Spy render device, not three duplicates).
     $steamRoot = $null
     try {
         $steamPath = (Get-ItemProperty -LiteralPath 'HKCU:\Software\Valve\Steam' -ErrorAction Stop).SteamPath
@@ -317,7 +317,7 @@ try {
         if ($LASTEXITCODE -ne 0) { throw "Human Fall Flat compatibility setup failed (exit $LASTEXITCODE)." }
     }
     if ($threeDMarkInstalled) {
-        Write-Host '[post] Applying 3DMark compatibility: cpugraphics policy, WARP shim, desktop launcher...'
+        Write-Host '[post] Applying 3DMark compatibility: cpugraphics policy, visible topology, single-device WARP shim, desktop launcher...'
         & "$env:WINDIR\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass `
             -File (Join-Path $installRoot '3DMarkSetup.ps1')
         if ($LASTEXITCODE -ne 0) { throw "3DMark compatibility setup failed (exit $LASTEXITCODE)." }

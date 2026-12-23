@@ -2,11 +2,14 @@
 // These helper executables describe DXGI adapters to 3DMark. The Microsoft
 // Basic Render Driver is a real D3D12 FL 12.1 WARP device but 3DMark filters
 // it out by its literal description and reads the D3D11 FL 11.0 value from
-// dxinfo. This shim runs the backed-up original helper and rewrites the WARP
-// entries to make Time Spy runnable. It exposes all three WARP entries; the
-// WDDM 3.2 / CpuGFX-monitor entry (LUID 44384) renders actual (slow) frames,
-// whereas the primary Basic Display WARP entry (44193, WDDM 1.3) only showed
-// a loading screen then black. The launcher/mirror handles visibility.
+// dxinfo. This shim runs the backed-up original helper and exposes ONLY the
+// WDDM 3.2 WARP adapter attached to the CpuGraphics monitor (the entry whose
+// original dxinfo has Flags=2 and a non-primary DesktopCoordinates). It is the
+// adapter that renders actual (slow) Time Spy frames; the primary Basic Display
+// WARP entry (WDDM 1.3) only showed loading then black. Other WARP entries are
+// removed so 3DMark lists ONE usable render device instead of three duplicates.
+// 3DMarkWindow.ps1 still uses the built-in windowed mode and moves the window
+// from the CpuGraphics monitor to the physical Basic Display.
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -66,22 +69,43 @@ internal static class Program
         const string shown = "CpuGraphics Virtual GPU (WARP)";
         if (name == "dxinfo")
         {
-            return Regex.Replace(text, "<Adapter>.*?</Adapter>", delegate(Match m)
+            MatchCollection adapters = Regex.Matches(text, "<Adapter>.*?</Adapter>", RegexOptions.Singleline);
+            var kept = new List<string>();
+            foreach (Match m in adapters)
             {
                 string block = m.Value;
-                if (block.Contains("<Description>" + warped + "</Description>"))
-                {
-                    block = block.Replace("<Description>" + warped + "</Description>", "<Description>" + shown + "</Description>");
-                    block = block.Replace("<DxFeatureLevel>11.0</DxFeatureLevel>", "<DxFeatureLevel>12.1</DxFeatureLevel>");
-                    block = block.Replace("<Flags>2</Flags>", "<Flags>0</Flags>");
-                }
-                return block;
-            }, RegexOptions.Singleline);
+                bool isFastWarp = block.Contains("<Flags>2</Flags>") && Regex.IsMatch(block, "<DesktopCoordinates>");
+                if (!isFastWarp || !block.Contains("<Description>" + warped + "</Description>")) continue;
+                block = block.Replace("<Description>" + warped + "</Description>", "<Description>" + shown + "</Description>");
+                block = block.Replace("<DxFeatureLevel>11.0</DxFeatureLevel>", "<DxFeatureLevel>12.1</DxFeatureLevel>");
+                block = block.Replace("<Flags>2</Flags>", "<Flags>0</Flags>");
+                block = block.Replace("<WDDM>1300</WDDM>", "<WDDM>3200</WDDM>");
+                kept.Add(block);
+            }
+            if (adapters.Count == 0 || kept.Count == 0) return text;
+            int first = adapters[0].Index;
+            int last = adapters[adapters.Count - 1].Index + adapters[adapters.Count - 1].Length;
+            return text.Substring(0, first) + string.Join("\n  ", kept.ToArray()) + text.Substring(last);
         }
 
-        // adapter_info and DXR_info: rename all WARP adapter descriptions.
-        return Regex.Replace(text, "\"description\"\\s*:\\s*\"" + Regex.Escape(warped) + "\"",
-            "\"description\" : \"" + shown + "\"");
+        // adapter_info / DXR_info: keep only the non-primary adapter object that
+        // has a monitor (the CpuGraphics-display WARP). Drop the primary-display
+        // WARP and the third adapter with an empty monitor list.
+        int open = text.IndexOf('[');
+        int close = text.LastIndexOf(']');
+        if (open < 0 || close <= open) return text;
+        List<string> objects = SplitTopLevelObjects(text.Substring(open + 1, close - open - 1));
+        var keptObjects = new List<string>();
+        foreach (string obj in objects)
+        {
+            if (Regex.IsMatch(obj, "\"primaryDisplay\"\\s*:\\s*true")) continue;
+            if (!Regex.IsMatch(obj, "\"monitors\"\\s*:\\s*\\[\\s*\\{")) continue;
+            string renamed = Regex.Replace(obj, "\"description\"\\s*:\\s*\"" + Regex.Escape(warped) + "\"",
+                "\"description\" : \"" + shown + "\"");
+            keptObjects.Add(renamed);
+        }
+        if (keptObjects.Count == 0) return text;
+        return text.Substring(0, open + 1) + string.Join(",", keptObjects.ToArray()) + text.Substring(close);
     }
 
     // Return top-level {...} objects from a JSON array body without relying on

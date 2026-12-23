@@ -46,10 +46,18 @@ CpuGraphics command line
       with window restore/foreground handled by its text PowerShell helper).
 
   cpu-gfx 3dmark
-      Reapply the tested 3DMark setup: keep CpuGraphics enabled and extended
-      with Basic Display primary, apply the local WARP description shim, and
-      point the desktop shortcut at the editable 3DMark.bat launcher (which
-      auto-configures Time Spy custom windowed mode and moves its window).
+      Restore the CpuGraphics 3DMark setup: cpugraphics policy + visible
+      topology, the single-render-device WARP descriptor shim, and the desktop
+      3DMark.bat launcher. The shim exposes ONLY the WARP adapter attached to
+      the CpuGraphics monitor, so Time Spy lists one usable render device
+      (CpuGraphics Virtual GPU (WARP)). The launcher configures Time Spy
+      custom windowed mode and moves its window onto the physical display.
+      This is also applied automatically after install/reinstall.
+
+  cpu-gfx 3dmark restore
+      Undo the WARP descriptor shim only: restore the original 3DMark adapter
+      helpers (Microsoft Basic Render Driver). Time Spy then honestly reports
+      that a compatible DirectX 12 GPU is required and lists no render device.
 
   cpu-gfx uninstall
       Remove the driver, runtime registrations and trust certificate.
@@ -312,14 +320,23 @@ switch ($Command.ToLowerInvariant()) {
         exit 0
     }
     '3dmark' {
+        $restoreOriginal = $false
+        if ($Rest.Count -gt 0) {
+            if ($Rest -contains 'restore' -or $Rest -contains 'off' -or $Rest -contains '-RestoreOriginal') { $restoreOriginal = $true }
+            elseif ($Rest -contains 'shim' -or $Rest -contains '-ApplyShim') { $restoreOriginal = $false }
+            else { throw 'Usage: cpu-gfx 3dmark [restore]' }
+        }
         if (-not (Test-CpuGraphicsAdmin)) {
             $selfArgs = '-NoProfile -ExecutionPolicy Bypass -File ' + (Quote-CpuGraphicsArg $PSCommandPath) + ' 3dmark'
+            if ($restoreOriginal) { $selfArgs += ' restore' }
             $process = Start-Process -FilePath $powershell -Verb RunAs -ArgumentList $selfArgs -PassThru -Wait
             exit $process.ExitCode
         }
         $setupScript = Join-Path $root '3DMarkSetup.ps1'
         if (-not (Test-Path -LiteralPath $setupScript)) { throw '3DMarkSetup.ps1 is missing from the installed package.' }
-        & $powershell -NoProfile -ExecutionPolicy Bypass -File $setupScript
+        $setupArgs = @('-NoProfile','-ExecutionPolicy','Bypass','-File',$setupScript)
+        if ($restoreOriginal) { $setupArgs += '-RestoreOriginal' }
+        & $powershell @setupArgs
         exit $LASTEXITCODE
     }
     'remove' {

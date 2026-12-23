@@ -37,6 +37,38 @@ try {
         Write-Host 'state.json was not found; performing best-effort cleanup.'
     }
 
+    # Undo the 3DMark adapter-descriptor shim before removing the install tree.
+    # Otherwise 3DMark keeps reporting the Windows WARP devices as
+    # "CpuGraphics Virtual GPU (WARP)" even though the CpuGraphics driver is gone.
+    # The installed copy is preferred; the extraction alongside this uninstaller
+    # is a fallback for a partial/previous uninstall whose ProgramData was removed.
+    $restoreShim = Join-Path $installRoot 'extras\3dmark-warp-shim\restore-shim.ps1'
+    if (-not (Test-Path -LiteralPath $restoreShim)) {
+        $restoreShim = Join-Path $payloadDir 'extras\3dmark-warp-shim\restore-shim.ps1'
+    }
+    if (Test-Path -LiteralPath $restoreShim) {
+        $threeDMarkProcesses = @(Get-Process -Name 3DMark,3DMarkTimeSpy -ErrorAction SilentlyContinue)
+        if ($threeDMarkProcesses.Count -gt 0) {
+            Write-Host 'Closing 3DMark to restore its original adapter helper files...'
+            foreach ($process in $threeDMarkProcesses) {
+                try { Stop-Process -Id $process.Id -Force -ErrorAction SilentlyContinue } catch { }
+            }
+        }
+        # 3DMark's UI Java process (javaw.exe under its own jre folder) can
+        # outlive a forced stop of 3DMark.exe. Close only that process, never
+        # some unrelated Java application that happens to be running.
+        $threeDMarkJava = @(Get-CimInstance Win32_Process -Filter "Name='javaw.exe'" -ErrorAction SilentlyContinue |
+            Where-Object { ($_.ExecutablePath -like '*\Steam\steamapps\common\3DMark\*') -or ($_.CommandLine -like '*3DMark*choros.jar*') })
+        foreach ($javaProcess in $threeDMarkJava) {
+            try { Stop-Process -Id $javaProcess.ProcessId -Force -ErrorAction SilentlyContinue } catch { }
+        }
+        if ($threeDMarkProcesses.Count -gt 0 -or $threeDMarkJava.Count -gt 0) { Start-Sleep -Seconds 1 }
+        Write-Host 'Restoring original 3DMark adapter helper files (undoing the WARP shim)...'
+        & $restoreShim
+    } else {
+        Write-Warning '3DMark shim restore script not found; original helper files were not restored.'
+    }
+
     Write-Host 'Stopping and removing the CpuGraphics Display Guard...'
     Remove-CpuGraphicsGuardTask
     Write-Host 'Removing CpuGraphics Virtual Display device and driver package...'

@@ -63,14 +63,22 @@ GT2 黑屏）。最终确认的关键事实：
 `results/windowed-gt2-on-basicdisplay.png`、`results/windowed-launcher-verification.txt`。
 本次只验证到两个 Graphics Test 的真实画面与自动移动，随后停止，未等待 CPU Test 或最终分数。
 
-**重装恢复（2026-12-22 19:50–19:56 修复）：** 旧版 ZIP 卸载会删除 Display Guard 状态并把
-快捷方式还原为 `.url`，重装后的默认 `basicdisplay` 策略会把 CpuGraphics 适配器再次 park
-（设备管理器显示已禁用，手动启用后 Guard 又会 park），所以两个游戏无法启动。现在
-`install.ps1` 检测到 Steam 已安装 3DMark（appmanifest_223850.acf）后会自动运行
-`3DMarkSetup.ps1`：设 `cpugraphics` 策略、Basic Display 主屏/CpuGraphics 扩展、重新应用本
-shim、恢复 `3DMark.lnk`。也可手动执行 `C:\\ProgramData\\CpuGraphics\\bin\\cpu-gfx.exe 3dmark`。
-本次修复后重装实测：适配器 OK/problem=0，Guard `parked=False`，3DMark 快捷方式自动进入
-Time Spy 自定义窗口模式页，19:56:07 重新自动把 workload 窗口移到 `0,-30,2576,1070 fg=True`。
+**重装恢复与 shim 默认策略（2026-12-22 修复，2026-12-23 最终调整）：** 旧版 ZIP 卸载会删除
+Display Guard 状态并把快捷方式还原为 `.url`，重装后的默认 `basicdisplay` 策略会把 CpuGraphics
+适配器再次 park，所以两个游戏无法启动。现在 `install.ps1` 检测到 Steam 已安装 3DMark
+（appmanifest_223850.acf）后会自动运行 `3DMarkSetup.ps1`：设 `cpugraphics` 策略、Basic Display
+主屏/CpuGraphics 扩展、应用新版单渲染设备 WARP shim、恢复 `3DMark.lnk`。旧版“改三条 WARP”
+会让重装后 3DMark 显示三条合成的 `CpuGraphics Virtual GPU (WARP)`；现在 `dxinfo` 只保留原
+`Flags=2`、WDDM 3.2、带 CpuGraphics 显示器输出的那条 WARP，`adapter_info`/`DXR_info` 也只保留
+那个非主屏且有显示器的对象，另外两条完全不输出。2026-12-23 22:12 实测 Time Spy 的“渲染设备”
+下拉框只列 **1 条** `CpuGraphics Virtual GPU (WARP)`；`workload` 使用 `dxgi_adapter_luid=45716`
+（运行时值，重装会变）、`is_windowed=True`。启动器把窗口从 `1024,0,3600,1100` 移到
+`0,-30,2576,1070`，22:12:46 物理屏抓图是真实 GT1 博物馆场景（`results/single-device-gt1-visible.png`）。
+下拉框只有一条的截图是 `results/single-device-render-dropdown.png`，完整记录是
+`results/single-device-shim-verification.txt`。
+正常恢复用 `cpu-gfx.exe 3dmark`；仅排障时用 `cpu-gfx.exe 3dmark restore`（`-RestoreOriginal`）
+恢复原始 helper，此时无渲染设备且 Time Spy 显示不兼容；卸载也会自动撤销 shim。
+`3DMarkWindow.ps1` 只在检测到 shim 已应用时自动进入 Time Spy 自定义窗口模式并移动 workload。
 
 ## 为什么不是改 CpuGraphics 驱动
 
@@ -116,12 +124,12 @@ Windows 系统 DLL。原文件备份为同目录的 `*.real.exe`：
 
 | 被替换文件 | 原始角色 | shim 的改写 |
 | --- | --- | --- |
-| `dxinfo.exe` | 输出 DXGI 适配器 XML（3DMark 从中读 Description / DxFeatureLevel） | 对所有 description 为 `Microsoft Basic Render Driver` 的 `<Adapter>`：description → `CpuGraphics Virtual GPU (WARP)`，`11.0` → `12.1`，`Flags 2` → `0`；**保留三条 WARP，不改 WDDM** |
-| `adapter_info.exe` | 输出 D3D12 能力 JSON（渲染设备列表、shader model / RT tier 等） | 所有 description → `CpuGraphics Virtual GPU (WARP)` |
-| `DXR_info.exe` | 输出高级特性 JSON（与 adapter_info 按 LUID 合并） | 所有 description → `CpuGraphics Virtual GPU (WARP)` |
+| `dxinfo.exe` | 输出 DXGI 适配器 XML（3DMark 从中读 Description / DxFeatureLevel） | **只保留**原 `Flags=2`、WDDM 3200、带 CpuGraphics `DesktopCoordinates` 的那条 WARP `<Adapter>`；其 description → `CpuGraphics Virtual GPU (WARP)`，`11.0` → `12.1`，`Flags 2` → `0`；另外两条（主屏 WARP 与无输出 WARP）整块删除 |
+| `adapter_info.exe` | 输出 D3D12 能力 JSON（渲染设备列表、shader model / RT tier 等） | **只保留有显示器数组且 `primaryDisplay=false` 的非主屏对象**（CpuGraphics WARP），其 description → `CpuGraphics Virtual GPU (WARP)`；主屏 WARP 与无显示器对象删除 |
+| `DXR_info.exe` | 输出高级特性 JSON（与 adapter_info 按 LUID 合并） | 同样只保留非主屏、带 CpuGraphics 显示器的对象并改 description → `CpuGraphics Virtual GPU (WARP)` |
 
 Shim 程序（`shim/Program.cs`，C# .NET Framework 4，编译为三个同内容的约 6.5 KB exe）运行对应的 `*.real.exe`，
-读取 stdout 做上述 XML/JSON 改写后输出。它只是让 3DMark 的筛选器通过，**并没有给 WARP
+读取 stdout 做上述 XML/JSON 过滤与改写后输出。它只是让 3DMark 的筛选器通过，**并没有给 WARP
 增加任何硬件能力，也没有修改 Direct3D/WARP 本身**。原始文件备份见
 `C:\Program Files (x86)\Steam\steamapps\common\3DMark\bin\x64\*.real.exe`。
 
@@ -140,6 +148,13 @@ powershell -NoProfile -ExecutionPolicy Bypass -File C:\ProgramData\CpuGraphics\e
 `apply-shim.ps1` 首次运行会把原始 exe 备份为 `*.real.exe`，重复运行只覆盖 shim 文件。
 Steam 验证 3DMark 文件完整性或更新 3DMark 会恢复原文件（并可能删除 `.real.exe`），之后需
 重新运行 `apply-shim.ps1`。`restore-shim.ps1` 会恢复三个原文件并删除 `.real.exe`。
+
+**卸载清理（2026-12-23 修复）：** `uninstall.ps1` 现在会在删除 CpuGraphics 安装前自动关闭
+3DMark 并调用 `restore-shim.ps1`，从 `*.real.exe` 放回三个原始 helper。即使 `CpuGraphics`
+的 ProgramData 已经被旧版卸载器删掉，也可以从新版 ZIP 再运行一次 `uninstall.ps1`；它会使用
+解压目录里的 `extras\3dmark-warp-shim\restore-shim.ps1` 回退。此前只卸载驱动不恢复 shim 时，
+设备管理器虽然只剩 Microsoft 基本显示适配器，3DMark 仍会把 Windows WARP 条目显示为
+`CpuGraphics Virtual GPU (WARP)`；这是残留的辅助程序改写，不是 CpuGraphics 驱动还在。
 
 ## 实测过程
 

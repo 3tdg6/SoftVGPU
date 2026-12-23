@@ -1,0 +1,22 @@
+﻿Single render-device shim verification - 2026-12-23 22:11-22:13 (Asia/Shanghai)
+Installed state after user's uninstall/reinstall: CpuGraphics adapter OK, Guard cpugraphics.
+Before refined shim: helper originals restored, Time Spy showed no render device.
+Experimental single-device shim applied: dxinfo reports exactly ONE adapter block:
+  LUID 0,45716, Flags 0, WDDM 3200, DxFeatureLevel 12.1, Description "CpuGraphics Virtual GPU (WARP)",
+  DesktopCoordinates 1024,0,2944,1080.
+adapter_info and DXR_info filtered to exactly one non-primary object with a monitor.
+3DMark UI Time Spy custom: render-device dropdown has exactly one option "CpuGraphics Virtual GPU (WARP)"
+  (results/single-device-render-dropdown.png).
+Timeline:
+  22:12:01 clicked Run Custom (windowed mode already auto-enabled by 3DMarkWindow.ps1).
+  22:12:23 3DMark log: Begin workload set Time Spy Graphics Test 1 Custom.
+  workload settings: dxgi_adapter_luid=45716, is_windowed=True, rendering_resolution 2560x1440.
+  22:12:24.730 launcher log: moved window 1024,0,3600,1100 -> 0,-30,2576,1070 fg=True.
+  22:12:46 physical-screen capture: actual Time Spy Graphics Test 1 museum scene visible on BasicDisplay
+  (results/single-device-gt1-visible.png).
+Commands verified on installed copy:
+  cpu-gfx.exe 3dmark restore -> 3 originals (Microsoft Basic Render Driver), 0 .real backups.
+  cpu-gfx.exe 3dmark -> 1 adapter block (CpuGraphics Virtual GPU (WARP)), 3 backups.
+Final install.ps1 post-install calls 3DMarkSetup.ps1 default -> single-device shim auto-applied after reinstall.
+Uninstall.ps1 calls restore-shim.ps1 before deleting the CpuGraphics installation tree.
+Test stopped after confirming the visible GT1 scene; CPU test/final score not awaited (still non-official).

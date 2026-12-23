@@ -164,6 +164,23 @@ function Get-SafeWindowHandle {
     }
 }
 
+function Test-ThreeDMarkShimActive {
+    # The experimental shim replaces the original helper with a small launcher
+    # (about 7 KB) and keeps the original as dxinfo.real.exe. Without it, do
+    # not auto-open Time Spy or show fake CpuGraphics GPU entries: just open
+    # the normal 3DMark main window. Opt in with: cpu-gfx.exe 3dmark shim
+    try {
+        $game = Get-Process -Name '3DMark' -ErrorAction SilentlyContinue |
+            Where-Object { $_.Path -and (Test-Path -LiteralPath (Join-Path (Split-Path $_.Path -Parent) 'dxinfo.exe')) } |
+            Select-Object -First 1
+        if ($null -eq $game) { return $false }
+        $binDir = Split-Path -Path $game.Path -Parent
+        $dxinfo = Join-Path $binDir 'dxinfo.exe'
+        $original = Join-Path $binDir 'dxinfo.real.exe'
+        return ((Test-Path -LiteralPath $original) -and ((Get-Item -LiteralPath $dxinfo).Length -lt 1048576))
+    } catch { return $false }
+}
+
 function Find-MainWindow {
     foreach ($process in @(Get-Process -Name $ProcessName -ErrorAction SilentlyContinue)) {
         $hwnd = Get-SafeWindowHandle $process
@@ -252,6 +269,14 @@ try {
     if (-not $freshLaunch) {
         # Already open from an earlier shortcut launch: just bring main front.
         # The original watcher (if still running) keeps handling workloads.
+        exit 0
+    }
+
+    if (-not (Test-ThreeDMarkShimActive)) {
+        # Honest default after a normal install: no WARP-descriptor shim, so
+        # Time Spy correctly says that a compatible DX12 GPU is required.
+        # Leave the normal 3DMark main UI as-is and do not start a watcher.
+        Write-LauncherLog 'WARP shim not active: normal 3DMark main UI left at home; Time Spy opt-in not configured.'
         exit 0
     }
 
