@@ -2,20 +2,26 @@
 # Text helper called by 3DMark.bat. It does the window/UI work that batch cannot:
 #   1. launch AppID 223850 through Steam if 3DMark is not running;
 #   2. wait for and bring forward the 3DMark main window;
-#   3. on a fresh launch, navigate the fixed UI to Time Spy > Custom settings and
-#      enable 3DMark's built-in "Windowed mode" option. The button then reads
-#      "Run Custom" ("运行自定义") and the user clicks it;
-#   4. while 3DMark is open, watch for each visible 3DMarkTimeSpy workload window
-#      (GT1, GT2, CPU) and move it, WITHOUT resizing, from the CpuGraphics
-#      virtual display (1024,0) to the physical Basic Display (0,-30). Moving the
-#      taskbar/title bar offscreen makes the client area fill the 1024x768 screen.
+#   3. on a fresh launch, navigate the fixed UI to Time Spy > Custom settings,
+#      leave 3DMark's "Windowed mode" switch OFF, and select the 640x480 output
+#      resolution. The button then reads "Run Custom" ("运行自定义") and the
+#      user clicks it;
+#   4. only observe/log the native full-screen 3DMarkTimeSpy workload windows.
+#      NEVER move, resize or focus-steal them.
 #
-# Why windowed mode is required: on this WARP adapter the normal full-screen
-# Time Spy swapchain does not show real frames on the primary Basic Display,
-# and moving a full-screen workload makes 3DMark invalidate it. In 3DMark's
-# own windowed mode the fast WARP adapter (LUID 44384 / DISPLAY2) renders real
-# frames; moving the already-windowed window to DISPLAY1 does not invalidate.
-# Do NOT resize the workload window after launch (that made later frames black).
+# 2026-12-25 finding: a Time Spy SUCCESS log was NOT evidence of real rendering,
+# and neither were our earlier loop_count=5 repeats: the 3DMark archive held only
+# 26 frame timestamps in total across five short time-driven passes.
+# A graphics test runs a fixed wall-clock timeline; at ~0.08 fps WARP finishes
+# normal mode after only a handful of frames. Fixed-FPS mode (fixed_fps=1 test:
+# 59 frames in 11m08s vs 6 frames in 1m53s normal) renders a deterministic
+# number of frames per timeline second. The job is patched to enable
+# enable_fixed_fps=true, fixed_fps=30 (while looping stays false). The verified
+# GT1 run produced 1741 unique frames over 4h48m; do not use loop repetition.
+# The same budget is now applied to BOTH GT1 and GT2. Their real workload jobs
+# are also redirected to the active PHYSICAL monitor's display_id, so the engine
+# creates the fullscreen output on the real screen (not virtual CpuGraphics).
+# Workload job is patched after Run Custom is clicked; no window is moved.
 #
 # The editable Steam path / AppID live in 3DMark.bat.
 
@@ -27,7 +33,7 @@ param(
     [string]$WindowTitle = '3DMark',
     [string]$WorkloadProcessName = '3DMarkTimeSpy',
     [int]$TimeoutSeconds = 150,
-    [int]$WatchSeconds = 14400,
+    [int]$WatchSeconds = 43200,
     [switch]$NoAutoConfigure
 )
 
@@ -138,6 +144,14 @@ public static class ThreeDMarkWindowNative
         keybd_event(0x22, 0, 0, UIntPtr.Zero); // VK_NEXT
         Thread.Sleep(70);
         keybd_event(0x22, 0, 2, UIntPtr.Zero);
+    }
+
+    public static void PressVirtualKey(byte key, int afterMs)
+    {
+        keybd_event(key, 0, 0, UIntPtr.Zero);
+        Thread.Sleep(60);
+        keybd_event(key, 0, 2, UIntPtr.Zero);
+        Thread.Sleep(afterMs);
     }
 
     // Move only: SWP_NOSIZE(1) | SWP_NOZORDER(4) | SWP_NOACTIVATE(0x10).
@@ -273,8 +287,8 @@ try {
     }
 
     if (-not (Test-ThreeDMarkShimActive)) {
-        # Honest default after a normal install: no WARP-descriptor shim, so
-        # Time Spy correctly says that a compatible DX12 GPU is required.
+        # The user explicitly restored the original helpers (3dmark restore):
+        # Time Spy then correctly says a compatible DX12 GPU is required.
         # Leave the normal 3DMark main UI as-is and do not start a watcher.
         Write-LauncherLog 'WARP shim not active: normal 3DMark main UI left at home; Time Spy opt-in not configured.'
         exit 0
@@ -302,15 +316,72 @@ try {
         Start-Sleep -Milliseconds 1200
         Click-MainRelative -X 240 -Y 411
         Start-Sleep -Milliseconds 1000
-        Write-LauncherLog 'config: enable Windowed mode'
-        Click-MainRelative -X 240 -Y 625
-        Start-Sleep -Milliseconds 1200
-        Write-LauncherLog 'config: done; waiting for Run Custom and workload'
+        # On a fresh app launch "Windowed mode" is OFF. Do NOT click its toggle:
+        # moving a windowed WARP workload to the other display intermittently
+        # livelocks GT1/GT2; native full-screen 640x480 on the CpuGraphics
+        # display is the only supported path. A SUCCESS log alone is not
+        # accepted as proof of rendering; fixed-FPS frame budget is required.
+        Write-LauncherLog 'config: keep Windowed mode OFF (native full-screen)'
+        # The fixed resolution list starts at 640x480. Hold Up to clamp there.
+        Write-LauncherLog 'config: select 640x480 output resolution'
+        Click-MainRelative -X 823 -Y 575
+        Start-Sleep -Milliseconds 700
+        for ($resolutionUp = 0; $resolutionUp -lt 60; $resolutionUp++) {
+            [ThreeDMarkWindowNative]::PressVirtualKey(0x26, 18) # Up -> clamps at 640x480
+        }
+        [ThreeDMarkWindowNative]::PressVirtualKey(0x0D, 1200) # Enter
+        Write-LauncherLog 'config: 640x480 output resolution selected'
+        Write-LauncherLog 'config: done; native full-screen 640x480; waiting for Run Custom and workload'
     }
 
-    # Leave 3DMark on Time Spy > Custom settings with Windowed mode enabled.
-    # The user clicks "Run Custom" (运行自定义) when ready. Then this watcher
-    # moves each windowed workload window to the physical display as it appears.
+    # The UI's resolution selector can miss and its Loop option repeats only
+    # short time-limited passes (not a complete render).
+    # A helper watches 3DMark's tmp directory for each newly-created GT1/GT2 job
+    # and atomically changes its actual job fields before the workload
+    # reads them: rendering_resolution [640,480], enable_fixed_fps true,
+    # fixed_fps 30, is_looping_enabled false. This decouples frame count from
+    # how fast WARP happens to run; the run ends naturally after the full budget.
+    # display_id is set to the active physical monitor, not CpuGraphics virtual.
+    $patcher = Join-Path $PSScriptRoot '3DMarkWorkloadPatcher.exe'
+    if (-not (Test-Path -LiteralPath $patcher -PathType Leaf)) {
+        throw "Workload patcher missing: $patcher"
+    }
+    Get-Process -Name '3DMarkWorkloadPatcher' -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+    $workloadTmp = Join-Path $env:ProgramData 'UL\3DMark\tmp'
+    $patchLog = Join-Path $logDir '3DMarkWorkloadPatch.log'
+    $physicalMonitors = @(Get-CimInstance Win32_PnPEntity -Filter "PNPClass='Monitor'" |
+        Where-Object { $_.Status -eq 'OK' -and $_.PNPDeviceID -match '^DISPLAY\\(?!CPG0C01\\)' })
+    if ($physicalMonitors.Count -lt 1) { throw 'No active physical monitor was found for Time Spy output.' }
+    $physical = $physicalMonitors | Where-Object { $_.PNPDeviceID -match 'DEFAULT_MONITOR' } | Select-Object -First 1
+    if ($null -eq $physical) { $physical = $physicalMonitors | Select-Object -First 1 }
+    $physicalDisplayId = '\\?\' + $physical.PNPDeviceID.Replace('\', '#') + '#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}'
+    # The physical output is attached to the WDDM primary WARP adapter (LUID is
+    # dynamic after reboot), while the old single-device shim only kept the
+    # faster CpuGraphics WARP visible. Read the backed-up original adapter_info
+    # output for the object with primaryDisplay=true. Use its EXACT canonical
+    # deviceId string (case matters to the engine) and its adapterUid.lowPart,
+    # then redirect the job to that real adapter/output pair. The original
+    # helper is only executed, never modified.
+    $aiReal = Join-Path (Split-Path $game.Path -Parent) 'adapter_info.real.exe'
+    if (-not (Test-Path -LiteralPath $aiReal -PathType Leaf)) { throw "Original adapter probe missing: $aiReal" }
+    $aiText = (& $aiReal 2>$null | Out-String)
+    $primaryMatch = [regex]::Match($aiText, '"primaryDisplay"\s*:\s*true')
+    if (-not $primaryMatch.Success) { throw 'Could not find primaryDisplay=true in adapter_info.real.exe output.' }
+    $primaryPrefix = $aiText.Substring(0, $primaryMatch.Index)
+    $deviceMatches = [regex]::Matches($primaryPrefix, '"deviceId"\s*:\s*"([^"]+)"')
+    $luidMatches = [regex]::Matches($primaryPrefix, '"lowPart"\s*:\s*(\d+)')
+    if ($deviceMatches.Count -lt 1 -or $luidMatches.Count -lt 1) { throw 'Could not parse physical monitor deviceId/LUID.' }
+    $physicalDisplayId = $deviceMatches[$deviceMatches.Count - 1].Groups[1].Value
+    $physicalLuid = [uint32]$luidMatches[$luidMatches.Count - 1].Groups[1].Value
+    if ($physicalDisplayId -notmatch '^\\\\\?\\DISPLAY#') { throw "Unexpected physical display id: $physicalDisplayId" }
+    Start-Process -FilePath $patcher -ArgumentList @(('"' + $workloadTmp + '"'), ('"' + $patchLog + '"'), [string]$WatchSeconds, ('"' + $physicalDisplayId + '"'), [string]$physicalLuid) -WindowStyle Hidden | Out-Null
+    Write-LauncherLog ('workload patcher armed: GT1+GT2 rendering_resolution=[640,480] enable_fixed_fps=true fixed_fps=30 is_looping_enabled=false display_id=' + $physicalDisplayId + ' dxgi_adapter_luid=' + $physicalLuid)
+
+    # Leave 3DMark on Time Spy > Custom settings with Windowed mode OFF.
+    # The user clicks "Run Custom" (运行自定义). The workload-job patcher above
+    # only edits the new temp JSON; the window watcher below is read-only and
+    # records appearance with the ORIGINAL rectangle. Never call MoveToPhysical
+    # or FocusExisting on a running workload.
     $watchDeadline = (Get-Date).AddSeconds($WatchSeconds)
     $lastWorkloadHandle = [IntPtr]::Zero
     $lastLog = [DateTime]::MinValue
@@ -325,21 +396,13 @@ try {
         if ($workHwnd -ne [IntPtr]::Zero) {
             if ($workHwnd -ne $lastWorkloadHandle) {
                 $lastWorkloadHandle = $workHwnd
-                $before = New-Object ThreeDMarkWindowNative+RECT
-                [void][ThreeDMarkWindowNative]::GetWindowRect($workHwnd, [ref]$before)
-                [void][ThreeDMarkWindowNative]::MoveToPhysical($workHwnd)
-                if (-not [ThreeDMarkWindowNative]::IsForeground($workHwnd)) {
-                    [void][ThreeDMarkWindowNative]::FocusExisting($workHwnd)
-                }
-                $after = New-Object ThreeDMarkWindowNative+RECT
-                [void][ThreeDMarkWindowNative]::GetWindowRect($workHwnd, [ref]$after)
-                Write-LauncherLog ("workload appeared {0}->{1} moved {2},{3},{4},{5} -> {6},{7},{8},{9} fg={10}" -f $before.Left,$before.Top,$before.Left,$before.Top,$before.Right,$before.Bottom,$after.Left,$after.Top,$after.Right,$after.Bottom,[ThreeDMarkWindowNative]::IsForeground($workHwnd))
+                $rect = New-Object ThreeDMarkWindowNative+RECT
+                [void][ThreeDMarkWindowNative]::GetWindowRect($workHwnd, [ref]$rect)
+                Write-LauncherLog ("workload appeared native full-screen unchanged rect {0},{1},{2},{3} fg={4}" -f $rect.Left,$rect.Top,$rect.Right,$rect.Bottom,[ThreeDMarkWindowNative]::IsForeground($workHwnd))
             }
         } elseif ($lastWorkloadHandle -ne [IntPtr]::Zero) {
             $lastWorkloadHandle = [IntPtr]::Zero
-            Write-LauncherLog 'workload window hidden; returning focus to main'
-            Start-Sleep -Milliseconds 400
-            if (Find-MainWindow) { [void][ThreeDMarkWindowNative]::ShowAndFocus($mainHwnd) }
+            Write-LauncherLog 'workload window hidden (not touched; native focus handling)'
         }
         Start-Sleep -Milliseconds 160
     }

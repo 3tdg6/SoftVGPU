@@ -80,6 +80,55 @@ Display Guard 状态并把快捷方式还原为 `.url`，重装后的默认 `bas
 恢复原始 helper，此时无渲染设备且 Time Spy 显示不兼容；卸载也会自动撤销 shim。
 `3DMarkWindow.ps1` 只在检测到 shim 已应用时自动进入 Time Spy 自定义窗口模式并移动 workload。
 
+**2026-12-24 修复“前几帧后画面卡死”：改成 1024×768 后完整跑完。** 上段只验证了渲染设备数与
+早期帧，未等到全流程。默认 2560×1440 的窗口化 WARP 实际会几秒到几十秒才出现一帧：复现运行
+在14:19:20.9/25.7、14:19:57.0、14:20:24.1 后到14:20:52窗口隐藏都没有新画面。用户前一次
+2560×1440 运行中，GT1 虽 SUCCESS，GT2 从22:24:33一直等到23:17:49，最终 `workload produced no
+result`（53分16秒，结果FAILED）。CPU高低循环正是这些超长 WARP 帧内的工作，不是设备死锁。
+现在 `3DMarkWindow.ps1` 在新启动的自定义页除了启用窗口模式，还会用真实键盘输入把“分辨率”
+设为 `1024 × 768 (4:3)`：打开下拉框 → Up×60（夹到顶部640×480）→ Down×5 → Enter；已实测
+自动配置后的界面为1024×768、窗口模式是、渲染设备1条（`results/full-run-1024x768-auto-config.png`）。
+2026-12-24 14:31:08–15:15:49 实测全部三个阶段 **SUCCESS**：GT1 1分58秒、GT2 2分28秒、
+CPU Test 40分02秒；正常结果文件 `3DMark-TimeSpyCustom-0-20261224151550.3dmark-result`，
+显卡9/CPU66/总分0（非受支持 WARP 自定义参考值）。
+外部监视约0.5秒采样CPU/窗口、约5秒抓物理屏，共454次至15:15:31；GT1/GT2的最大新画面间隔
+分别30.4/34.6秒，CPU阶段420张中418个不同画面、最大间隔8.2秒，最后15:15:49
+`Benchmark completed`。证据：
+`results/full-run-1024x768-monitoring.txt`、`results/full-run-1024x768-result-screen.png`、
+`results/full-run-1024x768-gt1.png`、`results/full-run-1024x768-gt2.png`、`results/full-run-1024x768-cpu.png`。
+CPU Test 自己固定渲染1920×1080，所以仍需约40分钟且非常慢，但不再失败。注意这是自定义测试，
+WARP 不是3DMark认可的正式DX12 GPU，分数0不代表没有完成流程。
+
+**2026-12-24 晚间更正（18:40 关键突破）：窗口化方案不稳定，改为 640×480 原生全屏。**
+17:05 用户重跑与随后六组带录屏重测表明：在 `启用窗口模式=是` 时即使降到640×480、停用异步计算、
+降低曲面细分、换回三适配器旧 shim，GT1也常在几帧后变成 Not Responding，HUD 的 FRAME 增长但
+TIME 不前进。这不是单纯速度慢，窗口化 WARP 路径存在间歇性 livelock。新启动器改为只选择
+`640 × 480 (4:3)`，**保持窗口模式为“否”**（新启动的3DMark默认值），watcher仅写日志，绝不移动/
+缩放工作负载或抢焦点。全屏 workload 原生位于 CpuGraphics 显示器 `1024,0,2944,1080`。
+当时记录过三次 3DMark 状态 `SUCCESS`，但**“GT1完成”的结论已被用户否定并撤回**：旧录像只有
+约2帧真实场景。3DMark 在极低帧率下也会在短时间后返回 SUCCESS；只有日志状态不够。
+随后把有限循环当成修复也被用户否定：归档逐帧数组证实普通GT1只有6帧、loop_count=5五轮
+合计也仅26帧，重复短时间线不等于完整渲染。根因是普通模式按固定真实时间线运行，WARP
+太慢时到点只完成几帧。最终改为**无循环的 fixed-FPS 模式**：
+`enable_fixed_fps=true, fixed_fps=30, is_looping_enabled=false` 并固定 `rendering_resolution=[640,480]`，
+实现见 `installer/src/3DMarkWorkloadPatcher.cs` 与编译的 `3DMarkWorkloadPatcher.exe`。
+2026-12-25 13:37:19.446→18:25:21.932自然结束（4小时48分02.486秒），GT1归档
+`BM/FPSTimes:E`为**1741个互不相同的递增真实帧**，状态SUCCESS（随后主动停GT2）。
+连续2fps录像 `recordings/gt1-fixed30-640x480-full.mp4` 为34853视频帧/17426.5秒/2.92GB，
+完整解码+像素变化统计与HUD均交叉验证。详见 `recordings/fixedfps-gt1-investigation.md`。
+该路径仍在CpuGraphics虚拟屏上运行，物理Basic Display看不到实时画面，必须看右屏录制；
+fixed-FPS为官方自定义模式，固定步长结果不是默认自由帧率跑的官方有效成绩。
+
+**2026-12-26：GT2完整帧 + 物理显示器原生输出。** 新patcher持续到同一程序生成的两个新job，
+对TimeSpyGt1C和TimeSpyGt2C都设fixed_fps30/no-loop/640×480。它不再只靠本shim暴露的虚拟输出：
+从原版`adapter_info.real.exe`取primaryDisplay=true的规范deviceId和adapterUid.lowPart（当前44821），
+把job的display_id、dxgi_adapter_luid同时改到物理WARP/output，原子替换JSON。只改display_id
+或大小写不匹配会崩；物理输出实际为`\\.\DISPLAY1` 1024×768，窗口矩形0,0,1024,768。
+仅勾选GT2的最终实测21:59:15.784→07:52:01.115自然结束，约9小时52分45秒，SUCCESS；
+RawMonitoringData的`BM/FPSTimes:E`为2191个唯一严格递增帧（73×30+1），比GT1的1741帧更多。
+连续2fps左屏录像`recordings/gt2-fixed30-physical-1024x768-full.mp4`：71381帧、35690.5秒、
+3.36GB，完整解码返回0，像素统计~2191。详见`recordings/gt2-physical-fixedfps-report.md`。
+
 ## 为什么不是改 CpuGraphics 驱动
 
 1. `CpuGraphics Virtual Display Adapter` 是 UMDF/IddCx 的间接显示接收端，只做显示合成接收。

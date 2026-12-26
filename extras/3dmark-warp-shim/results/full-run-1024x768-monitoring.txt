@@ -1,0 +1,68 @@
+3DMark Time Spy full-run verification — 2026-12-24 (Asia/Shanghai)
+=================================================================
+
+Machine state: CpuGraphics single-render-device shim active (dxinfo shows ONE
+CpuGraphics Virtual GPU (WARP), WDDM 3.2), Basic Display primary, CpuGraphics extended.
+
+Problem reproduced at the old default 2560x1440 custom windowed resolution
+----------------------------------------------------------------------------
+Run 14:18:55–14:22 (monitor csv in logs/t21-monitor-default2560; launcher log):
+  14:19:18 Begin GT1; window appears 14:19:20.645, moved 1024,0,3600,1100 ->
+  0,-30,2576,1070. Captured content changes at 14:19:20.9, 14:19:25.7,
+  14:19:57.0, 14:20:24.1; after that the physical screen was unchanged for
+  >28 seconds until the TS window hid at 14:20:52.408. CPU stayed active in
+  alternating high/low epochs. Monitor was stopped before waiting on GT2.
+The user's previous full run (saved 3DMark-TimeSpyCustom-FAILED-20261223231753):
+  GT1 22:22:07–22:24:33 SUCCESS, GT2 22:24:33–23:17:49 (53m16s) ended
+  "workload produced no result", no GT2 FPS samples. So the screen appeared
+  frozen because WARP frames at 2560x1440 were tens of seconds apart and GT2
+  never produced a result.
+
+Fix and successful run
+----------------------
+Installed launcher (3DMarkWindow.ps1) now selects 1024x768 (4:3) in 3DMark's own
+Custom settings, in addition to enabling Windowed mode.
+Auto-config confirmation: results/full-run-1024x768-auto-config.png
+  windowed=YES, render device one CpuGraphics Virtual GPU (WARP), resolution
+  1024x768 (4:3), all three test checkboxes enabled. User only clicks Run Custom.
+
+Full run (started 14:31:08.324 from Run Custom click 14:30:56):
+  GT1  Begin 14:31:17.581  End 14:33:15.879  = 1m58.298s  SUCCESS
+  GT2  Begin 14:33:16.540  End 14:35:44.685  = 2m28.145s  SUCCESS
+  CPU  Begin 14:35:45.344  End 15:15:47.138  = 40m01.794s SUCCESS
+  Benchmark completed 15:15:49.740; result written 15:15:53.987.
+  Result file: C:\Users\a\Documents\3DMark\3DMark-TimeSpyCustom-0-20261224151550.3dmark-result
+  (normal -0 result, NOT FAILED).
+  Result values: Graphics score 9, CPU score 66, overall 0.
+  Screenshot of the completed result page: results/full-run-1024x768-result-screen.png
+
+Continuous observation evidence
+-------------------------------
+The CPU/window monitor sampled every ~0.5s from 14:30:53.396 to 14:58:04.221,
+then a continuation from 14:57:58.270 to 15:15:53.711 (overlap; no gap until
+after result was written). The screen-capture monitor captured the 1024x768
+physical view every ~5s: 454 captures from 14:31:19.894 to 15:15:31.823, with a
+new frame visible through the end of CPU test. The TS window hid at 15:15:35.031;
+CPU monitor continued until 15:15:53.711 confirming completion.
+
+Per-phase screenshot/hash statistics from the capture CSV:
+  GT1: 16 captures, 7 unique hashes, max gap between new images 30.4s.
+  GT2: 17 captures, 6 unique hashes, max gap between new images 34.6s.
+  CPU: 420 captures, 418 unique hashes, max gap between new images 8.2s.
+Graphics tests were still very slow (seconds between frames), but unlike the
+old 2560x1440 run they advanced and both produced SUCCESS results. CPU Test
+ignores the 1024x768 custom graphics resolution and renders at its own 1920x1080
+(workload window 1936x1070), hence its ~40 minute duration. It was visibly
+updating throughout and completed normally.
+
+Images from the successful run:
+  results/full-run-1024x768-gt1.png   actual GT1 scene at 14:32:32
+  results/full-run-1024x768-gt2.png   actual GT2 scene at 14:34:38
+  results/full-run-1024x768-cpu.png   active CPU-test scene at 14:51:50
+These are physical Basic Display captures, with the Windows taskbar visible at bottom.
+
+Validation limits
+-----------------
+WARP is software rendering and 3DMark does not recognize it as an official GPU:
+the result is a custom benchmark with overall score 0 (graphics 9, CPU 66), not
+a certified score. The complete test flow now reaches the normal result page.

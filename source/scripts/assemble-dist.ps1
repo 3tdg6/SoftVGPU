@@ -28,7 +28,7 @@ Copy-Item -LiteralPath (Join-Path $root 'installer\common.ps1'), (Join-Path $roo
     (Join-Path $root 'installer\topology.ps1'), (Join-Path $root 'installer\HumanFallFlat.bat'),
     (Join-Path $root 'installer\HumanFallFlatWindow.ps1'),
     (Join-Path $root 'installer\3DMark.bat'), (Join-Path $root 'installer\3DMarkWindow.ps1'),
-    (Join-Path $root 'installer\3DMarkSetup.ps1') -Destination $stage -Force
+    (Join-Path $root 'installer\3DMarkSetup.ps1'), (Join-Path $root 'installer\3DMarkWorkloadPatcher.exe') -Destination $stage -Force
 Copy-Item (Join-Path $root 'installer\install.cmd'), (Join-Path $root 'installer\uninstall.cmd') (Join-Path $stage '.') -Force
 Copy-Item -LiteralPath (Join-Path $root 'installer\bin\cpu-gfx.exe') -Destination (Join-Path $stage 'bin\cpu-gfx.exe') -Force
 Copy-Item (Join-Path $root 'driver\build\package\*') (Join-Path $stage 'driver') -Force
@@ -76,6 +76,7 @@ Copy-Item -LiteralPath (Join-Path $root 'scripts\make-vendor-manifest.ps1') -Des
 Copy-Item -Path (Join-Path $root 'installer\*.ps1') -Destination (Join-Path $stage 'source\installer') -Force
 Copy-Item -LiteralPath (Join-Path $root 'installer\HumanFallFlat.bat') -Destination (Join-Path $stage 'source\installer\HumanFallFlat.bat') -Force
 Copy-Item -LiteralPath (Join-Path $root 'installer\3DMark.bat') -Destination (Join-Path $stage 'source\installer\3DMark.bat') -Force
+Copy-Item -LiteralPath (Join-Path $root 'installer\build-3DMarkWorkloadPatcher.ps1') -Destination (Join-Path $stage 'source\installer\build-3DMarkWorkloadPatcher.ps1') -Force
 Copy-Item -LiteralPath (Join-Path $root 'installer\install.cmd'), (Join-Path $root 'installer\uninstall.cmd'),
     (Join-Path $root 'installer\src') -Destination (Join-Path $stage 'source\installer') -Recurse -Force
 foreach ($file in @('BUILDING.md', 'vendor-manifest.json')) {

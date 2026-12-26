@@ -104,16 +104,61 @@ AppID、OpenGL 窗口参数等可改设置在文件顶部）和 `installer\Human
 
 3DMark 用同样形式的 `installer\3DMark.bat` + `installer\3DMarkWindow.ps1`：前者可编辑
 Steam 路径/AppID 223850；后者在 Windows PowerShell 中启动并置前主窗口，自动走到
-Time Spy → 自定义基准测试设置并启用 **“启用窗口模式”**，停在“运行自定义”让用户点击。
-后台 watcher 然后把每个已窗口化的 `3DMarkTimeSpy` 窗口只移动（不 resize）到物理 Basic Display，
-并在窗口消失后把主界面置前。当前本机桌面的 `3DMark.lnk` 指向已安装的 `3DMark.bat`；原始
+Time Spy → 自定义基准测试设置，把分辨率选成 **640×480 (4:3)**，保持窗口模式为“否”，
+停在“运行自定义”让用户点击。后台 watcher 只记录 `3DMarkTimeSpy` 原生全屏窗口位置与状态，
+不移动/resize/抢焦点。当前本机桌面的 `3DMark.lnk` 指向已安装的 `3DMark.bat`；原始
 `3DMark.url` 备份在 ProgramData 的 `backups\shortcuts\`。`extras\3dmark-warp-shim` 的新版
 只暴露 CpuGraphics 显示器所连接的 WARP（原 dxinfo Flags=2 / WDDM 3.2），过滤掉另外两条，
 因此 3DMark/Time Spy 只列出 **1 条** `CpuGraphics Virtual GPU (WARP)` 而不是三条重复项；
 它由 `3DMarkSetup.ps1` 默认应用（重装后自动恢复），有需要可以用
 `cpu-gfx.exe 3dmark restore` 撤回原始 `Microsoft Basic Render Driver` helpers。
 `3DMarkWindow.ps1` 的界面自动化按本机 3DMark 2.32 的固定中文布局
-（基准测试 → Time Spy → 自定义 → 启用窗口模式），Steam 版本更新后布局变化可能需要重调坐标。
+（基准测试 → Time Spy → 自定义 → 分辨率列表），Steam 版本更新后布局变化可能需要重调坐标。
+**2026-12-24 21:25 的最终路径：** 只选择 `640×480 (4:3)`，**不启用窗口模式**，也不移动
+workload 窗口。分辨率由真实键盘输入选：点击下拉框后 Up×60 夹到顶部640×480，然后 Enter
+（Home 在这个 Chromium select 弹窗中不起作用）。新启动默认窗口模式为“否”，脚本不再点击
+该开关；watcher 只记录原始全屏窗口矩形，不调用 SetWindowPos/FocusExisting。
+
+为什么放弃窗口化：12-24 晚间带录屏重测表明，即使640×480、停用异步计算、曲面细分1、换回
+三适配器旧 shim，windowed GT1 仍会在几帧后进入 Not Responding/livelock（HUD FRAME增长但
+TIME冻结），1024/640 均不稳定；详见 `recordings/retest-2026-12-24-1732-report.md` 和五段录像。
+改回640×480 **原生全屏**（留在 CpuGraphics 显示器）后，3DMark状态层曾三次SUCCESS
+（18:40:23–18:42:19、19:00:03–19:01:57、19:07:19–19:09:15）；但用户检查录像指出实际只有约2帧。
+我们复核后**撤回了“三次稳定完成”的结论**：SUCCESS不是渲染完成证据，高FPS主要来自加载阶段。
+loop_count=5后来也被证实只是重复了5次短时间线：归档原始 `BM/FPSTimes:E` 普通单次6项，
+五次循环合计也仅26项，不是上千真实帧，该“完整场景”结论已撤回。
+**2026-12-25 最终修复是单次无循环的 fixed-FPS：** 新生成的真实 GT1 workload JSON 被设为
+`rendering_resolution=[640,480]`、`enable_fixed_fps=true`、`fixed_fps=30`、
+`is_looping_enabled=false`。执行者是 `installer\src\3DMarkWorkloadPatcher.cs` /
+`installer\3DMarkWorkloadPatcher.exe`（重建 `installer\build-3DMarkWorkloadPatcher.ps1`），由
+`3DMarkWindow.ps1` 在等用户点“运行自定义”前启动；一次性打完补丁就退出，画质保持默认。
+最终GT1 `13:37:19.446→18:25:21.932`，墙钟4小时48分02.486秒自然结束；归档GT1
+`statusCode=SUCCESS`（整份归档因随后主动停GT2为FAILED）。`RawMonitoringData.json`的
+`BM/FPSTimes:E`共**1741项，全部唯一且严格递增**；这是单个GT1的1741个真实帧，无loop_count。
+全程连续2fps右屏录像 `recordings\gt1-fixed30-640x480-full.mp4` 有34853个视频帧、17426.5秒、
+2.92GB；ffmpeg完整解码返回0，像素变化统计和HUD FRAME增长均交叉印证。完整方法/对照/中止
+尝试见 `recordings\fixedfps-gt1-investigation.md`，最终归档在 `logs\t25c-fixed30-complete-GT1`。
+
+**2026-12-26 最新：GT2也完整、并改在物理显示器渲染。** `3DMarkWorkloadPatcher`持续等待并同时
+识别新 `TimeSpyGt1C`/`TimeSpyGt2C` jobs，对两者都设 fixed_fps=30、no-loop、640×480、debug log，
+还从原版 `adapter_info.real.exe` 的 primaryDisplay=true 对象取规范 deviceId和物理WARP LUID，
+把任务的 `display_id`、`dxgi_adapter_luid` 成对重定向（本次物理LUID44821，primary `\\.\DISPLAY1`
+1024×768）。替换JSON必须先写临时文件再File.Replace原子发布；否则会JSON parsing failed。只改
+display_id为规范物理ID但保留旧虚拟LUID，或物理LUID配非规范大小写路径，会让TimeSpy在初始化
+崩 c0000005 RVA dbe54。成功后物理屏从加载画面起显示真实GT2场景和HUD。最终只勾选GT2做验证：
+21:59:15.784 patch→07:52:01.115自然End约9h52m45s，正常`-0-`归档状态SUCCESS，
+`BM/FPSTimes:E`共**2191个唯一严格递增帧**（73×30+1）；连续1024×768/2fps录像
+`recordings\gt2-fixed30-physical-1024x768-full.mp4`有71381视频帧/35690.5s/3.36GB，完整解码
+返回0，像素变化统计~2191与HUD到2147印证。报告 `recordings\gt2-physical-fixedfps-report.md`，
+证据 `logs\t26d-gt2-physical-complete`。GT1此前全帧验收在虚拟屏完成；最终代码会对GT1/GT2
+都应用物理重定向（CPU不patch）。仍须关闭其他抢焦点程序；本次验证用logs里的FocusGuard防误点。
+旧报告 `recordings\fullscreen-640x480-GT1-stability-report.md` 已加撤回声明，只留作历史记录。
+全屏是“看得到画面”的反向取舍：它在 CpuGraphics 虚拟屏而不是物理 Basic Display，如需看
+实时画面须抓右屏/录右屏。
+
+历史窗口化运行（2026-12-24 14:31–15:15，1024×768）也曾完整跑完一次44分41秒（GT1/GT2/CPU
+全SUCCESS），但之后多次重测无法复现，不能再作为稳定性依据。旧记录位于
+`extras\3dmark-warp-shim\results\full-run-1024x768-monitoring.txt`。
 `installer\3DMarkSetup.ps1` 是可重复执行的 3DMark 恢复脚本（`cpu-gfx.exe 3dmark`）：
 设 `cpugraphics` 策略 + 可见拓扑、应用单渲染设备 WARP shim、恢复 `3DMark.lnk`；
 `-RestoreOriginal`（`cpu-gfx.exe 3dmark restore`）恢复原始 helper。`install.ps1` 在安装验证后

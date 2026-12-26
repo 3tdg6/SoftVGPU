@@ -50,7 +50,8 @@ try {
         'runtime\x64\libgallium_wgl.dll', 'runtime\x64\opengl32.dll',
         'runtime\x86\libgallium_wgl.dll', 'runtime\x86\opengl32.dll',
         'tools\devcon.exe', 'bin\CpuGraphicsProbe.exe', 'bin\CpuGraphicsD3DProbe.exe', 'bin\CpuGraphicsD3D12Probe.exe', 'bin\cpu-gfx.exe',
-        'HumanFallFlat.bat', 'HumanFallFlatWindow.ps1', '3DMark.bat', '3DMarkWindow.ps1', '3DMarkSetup.ps1', 'topology.ps1'
+        'HumanFallFlat.bat', 'HumanFallFlatWindow.ps1', '3DMark.bat', '3DMarkWindow.ps1', '3DMarkSetup.ps1',
+        '3DMarkWorkloadPatcher.exe', 'topology.ps1'
     )
     foreach ($relative in $required) {
         if (-not (Test-Path -LiteralPath (Join-Path $payloadDir $relative) -PathType Leaf)) {
@@ -67,7 +68,7 @@ try {
         }
     }
     foreach ($fileName in @('common.ps1', 'uninstall.ps1', 'verify.ps1', 'status.ps1', 'cpu-gfx.ps1', 'topology.ps1',
-                            'HumanFallFlat.bat', 'HumanFallFlatWindow.ps1', '3DMark.bat', '3DMarkWindow.ps1', '3DMarkSetup.ps1',
+                            'HumanFallFlat.bat', 'HumanFallFlatWindow.ps1', '3DMark.bat', '3DMarkWindow.ps1', '3DMarkSetup.ps1', '3DMarkWorkloadPatcher.exe',
                             'README.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md')) {
         $source = Join-Path $payloadDir $fileName
         if (Test-Path -LiteralPath $source) {
